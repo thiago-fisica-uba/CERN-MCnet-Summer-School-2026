@@ -1,0 +1,9 @@
+# CT14 central fits distributed with Sherpa: ct14nn (NNLO) or ct14n (NLO). Load after common.yaml.
+# The interface has no alpha_s, so Sherpa computes the running from alpha_s(MZ).
+PDF_LIBRARY: CT14Sherpa
+PDF_SET: ct14nn
+MPI_PDF_LIBRARY: CT14Sherpa
+MPI_PDF_SET: ct14nn
+ALPHAS: { USE_PDF: 0 }
+ALPHAS(MZ): 0.118
+ORDER_ALPHAS: 2

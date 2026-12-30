@@ -1,0 +1,11 @@
+# The diagrams that Order {QCD: 2, EW: 0} leaves out: photon, Z, H and W exchange.
+PARTICLE_DATA:
+  6: { Width: 0 }
+
+MEPS:
+  CORE_SCALE: VAR{sqr(175)}
+
+PROCESSES:
+  - 93 93 -> 6 -6:
+      Order: {QCD: 0, EW: 2}
+      Print_Graphs: graphs

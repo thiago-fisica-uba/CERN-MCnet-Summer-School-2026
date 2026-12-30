@@ -1,0 +1,4 @@
+PROCESSES:
+  - 93 93 -> 90 91 93{1}:
+      Order: {QCD: 0, EW: 2}
+      CKKW: 20

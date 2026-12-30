@@ -1,0 +1,142 @@
+\documentclass[a4paper]{article}
+
+\usepackage{feynmp}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{longtable}
+\usepackage{pst-text}
+
+\setlength{\headheight}{-1cm}
+\setlength{\headsep}{0mm}
+\setlength{\oddsidemargin}{-1in}
+\setlength{\evensidemargin}{-1in}
+\setlength{\textheight}{28truecm}
+\setlength{\textwidth}{21truecm}
+
+\newcommand{\p}{+}
+\newcommand{\m}{-}
+
+\begin{document}
+\begin{fmffile}{2_3__G__d__t__tb__d_fg}
+
+  \fmfset{thick}{1.25thin}
+  \fmfset{arrow_len}{2mm}
+  \fmfset{curly_len}{1.5mm}
+  \fmfset{wiggly_len}{1.5mm}
+  \fmfset{dot_len}{1mm}
+  \unitlength=0.5mm
+
+  \pagestyle{empty}
+
+  \begin{longtable}{ccc}
+
+  \parbox{45mm}{\begin{center}
+  Graph 1\\[6mm]
+  \begin{fmfgraph*}(50,50)
+    \fmfsurround{j_1,j_2,j_16,j_8,j_4}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmfv{decor.size=0ex,label=$J_{4}$}{j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{j_1,v_2_28_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_28_30}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{j_2,v_2_28_30}
+    \fmf{fermion,label.side=right,label=$d$}{v_2_28_30,v_16_12_28}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_16_12_28}
+    \fmf{fermion,label.side=right,label=$d$}{v_16_12_28,j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_16_12_28,v_8_4_12}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_4_12}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_4_12}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_4_12,j_4}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{45mm}{\begin{center}
+  Graph 2\\[6mm]
+  \begin{fmfgraph*}(50,50)
+    \fmfsurround{j_1,j_2,j_16,j_8,j_4}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmfv{decor.size=0ex,label=$J_{4}$}{j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{j_1,v_18_12_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_18_12_30}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_18_12_30,v_2_16_18}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_16_18}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{j_2,v_2_16_18}
+    \fmf{fermion,label.side=right,label=$d$}{v_2_16_18,j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_18_12_30,v_8_4_12}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_4_12}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_4_12}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_4_12,j_4}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{45mm}{\begin{center}
+  Graph 3\\[6mm]
+  \begin{fmfgraph*}(50,50)
+    \fmfsurround{j_1,j_8,j_4,j_2,j_16}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmfv{decor.size=0ex,label=$J_{4}$}{j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{j_1,v_14_16_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_14_16_30}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{v_12_2_14,v_14_16_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_12_2_14}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_12_2_14,v_8_4_12}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_4_12}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_4_12}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_4_12,j_4}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{j_2,v_12_2_14}
+    \fmf{fermion,label.side=right,label=$d$}{v_14_16_30,j_16}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{45mm}{\begin{center}
+  Graph 4\\[6mm]
+  \begin{fmfgraph*}(50,50)
+    \fmfsurround{j_1,j_8,j_4,j_2,j_16}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmfv{decor.size=0ex,label=$J_{4}$}{j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{j_1,v_8_22_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_22_30}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_22_30}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_22_30,v_4_18_22}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_4_18_22}
+    \fmf{fermion,label.side=right,label=$t$}{v_4_18_22,j_4}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_4_18_22,v_2_16_18}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_16_18}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{j_2,v_2_16_18}
+    \fmf{fermion,label.side=right,label=$d$}{v_2_16_18,j_16}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{45mm}{\begin{center}
+  Graph 5\\[6mm]
+  \begin{fmfgraph*}(50,50)
+    \fmfsurround{j_1,j_2,j_16,j_8,j_4}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmfv{decor.size=0ex,label=$J_{4}$}{j_16}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{j_1,v_26_4_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_26_4_30}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{v_18_8_26,v_26_4_30}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_18_8_26}
+    \fmf{gluon,label.side=right,label.dist=1.5curly_len,label=$g$}{v_18_8_26,v_2_16_18}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_16_18}
+    \fmf{fermion,label.side=right,label=$\bar{d}$}{j_2,v_2_16_18}
+    \fmf{fermion,label.side=right,label=$d$}{v_2_16_18,j_16}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_18_8_26}
+    \fmf{fermion,label.side=right,label=$t$}{v_26_4_30,j_4}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+
+  \end{longtable}
+
+\end{fmffile}
+\end{document}

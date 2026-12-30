@@ -1,0 +1,9 @@
+kernel,layout,registers
+FillAtomic,ArrayOfStructs,41
+FillAtomic,StructOfArrays,45
+FillMomenta,ArrayOfStructs,54
+FillMomenta,StructOfArrays,52
+FillRandom,ArrayOfStructs,34
+FillRandom,StructOfArrays,36
+FillWeights,ArrayOfStructs,35
+FillWeights,StructOfArrays,64

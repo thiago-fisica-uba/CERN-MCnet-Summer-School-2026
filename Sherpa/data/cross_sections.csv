@@ -1,0 +1,96 @@
+run,source,process or variation,sigma_pb,error_pb
+record_stable,integration,2_2__j__j__t__tb,484.97,0.989314
+record_stable,events,Nominal,1480.31,1480.31
+record_decayed,integration,2_2__j__j__t__tb,482.829,1.26998
+record_decayed,events,Nominal,423.185,423.185
+record_width,integration,2_2__j__j__t__tb,483.615,0.92928
+record_width,events,Nominal,478.74,478.74
+record_electroweak,integration,2_2__j__j__t__tb,2.5467,0.00713337
+record_electroweak,events,Nominal,1.16823,1.16823
+record_merged,integration,2_2__j__j__t__tb,483.455,0.902581
+record_merged,integration,2_3__j__j__t__tb__j,724.279,2.28335
+record_merged,events,Nominal,270.722,270.722
+ttbar_lo_300,integration,2_2__j__j__t__tb,482.852,0.918786
+ttbar_lo_300,events,Nominal,506.673,27.5688
+w_lo_muF2,integration,2_2__j__j__l__v,39967.7,34.6221
+w_lo_muF2,events,Nominal,199022,199022
+w_no_selector,integration,2_2__j__j__l__v,35636.4,30.7774
+w_no_selector,events,Nominal,59417.7,59417.7
+w_lo,integration,2_2__j__j__l__v,35669.2,30.9753
+w_lo,events,Nominal,35672.8,159.524
+w_lo,events,ME & PS: MUF=0.5,31123.3,160.872
+w_lo,events,ME & PS: MUF=2,39841,213.449
+w_lo,events,ME & PS: MUR=0.5,35602.3,207.438
+w_lo,events,ME & PS: MUR=0.5 MUF=0.5,31157.5,163.83
+w_lo,events,ME & PS: MUR=2,35765,163.119
+w_lo,events,ME & PS: MUR=2 MUF=2,39911.2,209.993
+w_lo,events,ME-only: MUF=0.5,31036.7,138.908
+w_lo,events,ME-only: MUF=2,39945.9,178.737
+w_lo,events,ME-only: MUR=0.5,35672.8,159.524
+w_lo,events,ME-only: MUR=0.5 MUF=0.5,31036.7,138.908
+w_lo,events,ME-only: MUR=2,35672.8,159.524
+w_lo,events,ME-only: MUR=2 MUF=2,39945.9,178.737
+w_with_tau,integration,2_2__j__j__l__v,53443.3,46.1238
+w_with_tau,events,Nominal,133690,133690
+w_merged,integration,2_2__j__j__l__v,35659.1,30.9156
+w_merged,integration,2_3__j__j__l__v__j,12498.6,28.5229
+w_merged,events,Nominal,38126.1,186.718
+w_merged,events,ME & PS: MUF=0.5,33499.1,185.827
+w_merged,events,ME & PS: MUF=2,42179.7,220.306
+w_merged,events,ME & PS: MUR=0.5,40087.8,253.276
+w_merged,events,ME & PS: MUR=0.5 MUF=0.5,35264.7,199.769
+w_merged,events,ME & PS: MUR=2,37001.6,184.781
+w_merged,events,ME & PS: MUR=2 MUF=2,40961.3,222.446
+w_merged,events,ME-only: MUF=0.5,33621.8,164.834
+w_merged,events,ME-only: MUF=2,42177.9,206.71
+w_merged,events,ME-only: MUR=0.5,40030.2,196.628
+w_merged,events,ME-only: MUR=0.5 MUF=0.5,35349.2,174.084
+w_merged,events,ME-only: MUR=2,36731.9,180.219
+w_merged,events,ME-only: MUR=2 MUF=2,40677.8,199.923
+ttbar_lo_3000,integration,2_2__j__j__t__tb,482.852,0.918786
+ttbar_lo_3000,events,Nominal,496.538,8.55298
+ttbar_lo,integration,2_2__j__j__t__tb,482.852,0.918786
+ttbar_lo,events,Nominal,488.994,3.2653
+ttbar_merged,integration,2_2__j__j__t__tb,483.455,0.902581
+ttbar_merged,integration,2_3__j__j__t__tb__j,724.279,2.28335
+ttbar_merged,events,Nominal,507.703,3.58152
+w_ct14nn,integration,2_2__j__j__l__v,35270.6,31.0442
+w_ct14nn,events,Nominal,35333.6,158.196
+w_ct14n,integration,2_2__j__j__l__v,34229.9,30.0547
+w_ct14n,events,Nominal,34280.4,151.692
+w_mass_79.379,integration,2_2__j__j__l__v,34690.6,29.8138
+w_mass_79.379,events,Nominal,34771.4,153.562
+w_mass_79.879,integration,2_2__j__j__l__v,35235.3,31.162
+w_mass_79.879,events,Nominal,35065.8,157.143
+w_mass_80.879,integration,2_2__j__j__l__v,36158.8,31.5096
+w_mass_80.879,events,Nominal,35861.6,160.264
+w_mass_81.379,integration,2_2__j__j__l__v,36585.9,31.8973
+w_mass_81.379,events,Nominal,36688,164.393
+w_mcatnlo,integration,2_2__j__j__l__v__QCD(BVI),39913.3,41.8348
+w_mcatnlo,integration,2_3__j__j__l__v__j__QCD(RS),1123.89,12.0609
+w_mcatnlo,events,Nominal,40990.2,226.587
+w_mcatnlo,events,ME & PS: MUF=0.5,38865.9,240.136
+w_mcatnlo,events,ME & PS: MUF=2,42176,255.153
+w_mcatnlo,events,ME & PS: MUR=0.5,41944.5,299.99
+w_mcatnlo,events,ME & PS: MUR=0.5 MUF=0.5,40049.4,252.326
+w_mcatnlo,events,ME & PS: MUR=2,40692.2,226.017
+w_mcatnlo,events,ME & PS: MUR=2 MUF=2,42159.7,257.175
+w_mcatnlo,events,ME-only: MUF=0.5,38904.3,214.43
+w_mcatnlo,events,ME-only: MUF=2,42265.2,239.687
+w_mcatnlo,events,ME-only: MUR=0.5,41612.1,234.823
+w_mcatnlo,events,ME-only: MUR=0.5 MUF=0.5,39836.1,221.394
+w_mcatnlo,events,ME-only: MUR=2,40491.3,221.311
+w_mcatnlo,events,ME-only: MUR=2 MUF=2,42058.6,232.728
+soft_none,integration,2_2__j__j__t__tb,482.852,0.918786
+soft_none,events,Nominal,479.719,10.1426
+soft_hadrons,integration,2_2__j__j__t__tb,482.852,0.918786
+soft_hadrons,events,Nominal,478.858,10.1249
+soft_mpi,integration,2_2__j__j__t__tb,482.852,0.918786
+soft_mpi,events,Nominal,476.569,10.079
+soft_both,integration,2_2__j__j__t__tb,482.852,0.918786
+soft_both,events,Nominal,497.022,10.4849
+atlas_lo,integration,2_2__j__j__t__tb,482.852,0.918786
+atlas_lo,events,Nominal,50.798,0.480131
+atlas_merged,integration,2_2__j__j__t__tb,483.455,0.902581
+atlas_merged,integration,2_3__j__j__t__tb__j,724.279,2.28335
+atlas_merged,events,Nominal,53.5034,0.533745

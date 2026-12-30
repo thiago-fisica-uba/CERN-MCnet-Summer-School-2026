@@ -1,0 +1,9 @@
+# pp -> l nu with l = e, mu. A massive tau drops out of the lepton container.
+PARTICLE_DATA:
+  15: { Massive: 1 }
+
+SELECTORS:
+  - [ Mass, 11, -12, 1., E_CMS ]
+  - [ Mass, 13, -14, 1., E_CMS ]
+  - [ Mass, -11, 12, 1., E_CMS ]
+  - [ Mass, -13, 14, 1., E_CMS ]

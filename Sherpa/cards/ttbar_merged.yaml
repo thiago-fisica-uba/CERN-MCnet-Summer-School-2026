@@ -1,0 +1,12 @@
+# Top pairs with 0 and 1 jets from matrix elements, merged at 20 GeV.
+PARTICLE_DATA:
+  6: { Width: 0 }
+
+MEPS:
+  CORE_SCALE: VAR{sqr(175)}
+
+PROCESSES:
+  - 93 93 -> 6 -6 93{1}:
+      Order: {QCD: 2, EW: 0}
+      CKKW: 20
+      Print_Graphs: graphs

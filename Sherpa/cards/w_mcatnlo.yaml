@@ -1,0 +1,9 @@
+# Amegic writes C++ code for the Born and dipole terms: run once, then ./makelibs, then again.
+PROCESSES:
+  - 93 93 -> 90 91:
+      Order: {QCD: 0, EW: 2}
+      NLO_Mode: MC@NLO
+      NLO_Order: {QCD: 1, EW: 0}
+      ME_Generator: Amegic
+      RS_ME_Generator: Comix
+      Loop_Generator: Internal

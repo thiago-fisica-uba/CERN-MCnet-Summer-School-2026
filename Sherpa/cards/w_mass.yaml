@@ -1,0 +1,6 @@
+# W mass as a tag: Sherpa ... MW:=80.379
+TAGS:
+  MW: 80.379
+
+PARTICLE_DATA:
+  24: { Mass: $(MW) }

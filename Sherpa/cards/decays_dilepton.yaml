@@ -1,0 +1,8 @@
+# W bosons decay to leptons only. Sherpa multiplies the cross section by the branching ratio of the open channels.
+HARD_DECAYS:
+  Enabled: true
+  Channels:
+    "24,2,-1": { Status: 0 }
+    "24,4,-3": { Status: 0 }
+    "-24,-2,1": { Status: 0 }
+    "-24,-4,3": { Status: 0 }

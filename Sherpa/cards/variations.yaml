@@ -1,0 +1,2 @@
+# On-the-fly weights. The factors multiply mu^2, so 4* varies muR and muF by factors of 2 (seven points).
+SCALE_VARIATIONS: 4*

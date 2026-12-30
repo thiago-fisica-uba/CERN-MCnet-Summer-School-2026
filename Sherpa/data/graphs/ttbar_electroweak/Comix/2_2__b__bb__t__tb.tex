@@ -1,0 +1,88 @@
+\documentclass[a4paper]{article}
+
+\usepackage{feynmp}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{longtable}
+\usepackage{pst-text}
+
+\setlength{\headheight}{-1cm}
+\setlength{\headsep}{0mm}
+\setlength{\oddsidemargin}{-1in}
+\setlength{\evensidemargin}{-1in}
+\setlength{\textheight}{28truecm}
+\setlength{\textwidth}{21truecm}
+
+\newcommand{\p}{+}
+\newcommand{\m}{-}
+
+\begin{document}
+\begin{fmffile}{2_2__b__bb__t__tb_fg}
+
+  \fmfset{thick}{1.25thin}
+  \fmfset{arrow_len}{2mm}
+  \fmfset{curly_len}{1.5mm}
+  \fmfset{wiggly_len}{1.5mm}
+  \fmfset{dot_len}{1mm}
+  \unitlength=0.5mm
+
+  \pagestyle{empty}
+
+  \begin{longtable}{ccc}
+
+  \parbox{40mm}{\begin{center}
+  Graph 1\\[6mm]
+  \begin{fmfgraph*}(40,40)
+    \fmfsurround{j_1,j_2,j_8,j_4}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmf{fermion,label.side=right,label=$\bar{b}$}{j_1,v_2_12_14}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_12_14}
+    \fmf{fermion,label.side=right,label=$b$}{v_2_12_14,j_2}
+    \fmf{photon,label.side=right,label.dist=1wiggly_len,label=$\gamma$}{v_2_12_14,v_8_4_12}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_4_12}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_4_12}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_4_12,j_4}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{40mm}{\begin{center}
+  Graph 2\\[6mm]
+  \begin{fmfgraph*}(40,40)
+    \fmfsurround{j_1,j_2,j_8,j_4}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmf{fermion,label.side=right,label=$\bar{b}$}{j_1,v_2_12_14}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_2_12_14}
+    \fmf{fermion,label.side=right,label=$b$}{v_2_12_14,j_2}
+    \fmf{dots,label.side=right,label.dist=1wiggly_len,label=$Z^0$}{v_2_12_14,v_8_4_12}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_4_12}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_4_12}
+    \fmf{fermion,label.side=right,label=$t$}{v_8_4_12,j_4}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+  \parbox{40mm}{\begin{center}
+  Graph 3\\[6mm]
+  \begin{fmfgraph*}(40,40)
+    \fmfsurround{j_1,j_4,j_8,j_2}
+    \fmfv{decor.size=0ex,label=$J_{0}$}{j_1}
+    \fmfv{decor.size=0ex,label=$J_{1}$}{j_2}
+    \fmfv{decor.size=0ex,label=$J_{2}$}{j_4}
+    \fmfv{decor.size=0ex,label=$J_{3}$}{j_8}
+    \fmf{fermion,label.side=right,label=$\bar{b}$}{j_1,v_4_10_14}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_4_10_14}
+    \fmf{fermion,label.side=right,label=$t$}{v_4_10_14,j_4}
+    \fmf{dots,label.side=right,label.dist=1wiggly_len,label=$W^{-}$}{v_8_2_10,v_4_10_14}
+    \fmfv{decor.size=0ex,label=$\begin{array}{c}\end{array}$}{v_8_2_10}
+    \fmf{fermion,label.side=right,label=$\bar{t}$}{j_8,v_8_2_10}
+    \fmf{fermion,label.side=right,label=$b$}{v_8_2_10,j_2}
+  \end{fmfgraph*}\end{center}\vspace*{5mm}} \\
+
+
+  \end{longtable}
+
+\end{fmffile}
+\end{document}

@@ -1,0 +1,250 @@
+Welcome to Sherpa, root on vm.
+Initialization of framework underway ...
+Local time: Sun Dec 27 22:23:06 2026
+Memory limit: 15.6129 GB
+Seed: 1234
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    ._                                                        │
+│                   .-#.                                                       │
+│                  .--+@.     .                                                │
+│                 .----@@.   +#-                                               │
+│                .-----+@@. +**@-         SHERPA v3.0.0 (Erebus)               │
+│        :-     .-------@@@+***#@-                                             │
+│       :=#*   .--------+@+*****@@-       Monte Carlo event generator          │
+│      :===@* .----------+******#@@-                                           │
+│     :====#@*----------+********@@@-     https://sherpa-team.gitlab.io        │
+│    :======@@*--------+*********#@@@-                                         │
+│                                                                              │
+│          Authors:  Enrico Bothmann, Lois Flower, Christian Gutschow,         │
+│                    Stefan Hoeche, Mareen Hoppe, Joshua Isaacson,             │
+│                    Max Knobbe, Frank Krauss, Peter Meinzinger,               │
+│                    Davide Napoletano, Alan Price, Daniel Reichelt,           │
+│                    Marek Schoenherr, Steffen Schumann, Frank Siegert         │
+│   Former Authors:  Gurpreet Singh Chahal, Timo Fischer, Tanju Gleisberg,     │
+│                    Hendrik Hoeth, Johannes Krause, Silvan Kuttimalai,        │
+│                    Ralf Kuhn, Thomas Laubrich, Sebastian Liebschner,         │
+│                    Andreas Schaelicke, Holger Schulz, Jan Winter             │
+│                                                                              │
+│ Users are kindly asked to cite SciPost Phys 7 (2019) 3, 034.                 │
+│                                                                              │
+│ This program uses a lot of genuine and original research work by others.     │
+│ Users are encouraged to also cite the various original publications.         │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+Git branch: rel-3.0.0
+Revision: v3.0.0.
+Initializing hadron particle information ...
+Initializing beam spectra ...
+  Type: Collider Setup
+  Beam 1: P+ (enabled = 0, momentum = (6500,0,0,6500))
+  Beam 2: P+ (enabled = 0, momentum = (6500,0,0,-6500))
+Initializing PDFs ...
+  Hard scattering:    NNPDF31_nnlo_as_0118_mc + NNPDF31_nnlo_as_0118_mc
+  MPI:                NNPDF31_nnlo_as_0118_mc + NNPDF31_nnlo_as_0118_mc
+Fixed electroweak parameters
+  Input scheme: Gmu scheme, input: GF, m_W, m_Z, m_h, widths
+  Ren. scheme:  Gmu
+  Parameters:   sin^2(\theta_W) = 0.223043 - 0.00110541 i
+                vev             = 246.218
+Set \alpha according to EW scheme
+  1/\alpha(0)   = 137.036
+  1/\alpha(def) = 132.119
+Particle data:
+┌─────────────────────────────────────────────────────────────────────────────────────────┐
+│      Name  Kf-code          Mass         Width   Stable  Massive   Active        Yukawa │
+├─────────────────────────────────────────────────────────────────────────────────────────┤
+│         d        1          0.01             0        1        0        1             0 │
+│         u        2         0.005             0        1        0        1             0 │
+│         s        3           0.2             0        1        0        1             0 │
+│         c        4          1.42             0        1        0        1             0 │
+│         b        5          4.92             0        1        0        1             0 │
+│         t        6         172.5             0        0        1        1         172.5 │
+│        e-       11      0.000511             0        1        0        1             0 │
+│        ve       12             0             0        1        0        1             0 │
+│       mu-       13         0.105             0        1        0        1             0 │
+│       vmu       14             0             0        1        0        1             0 │
+│      tau-       15         1.777   2.26735e-12        0        0        1             0 │
+│      vtau       16             0             0        1        0        1             0 │
+│         G       21             0             0        1        0        1             0 │
+│         P       22             0             0        1        0        1             0 │
+│         Z       23       91.1876        2.4952        0        1        1       91.1876 │
+│        W+       24        80.379         2.085        0        1        1        80.379 │
+│        h0       25        125.09        0.0041        0        1        1        125.09 │
+│ Instanton      999             0             0        0        0        1             0 │
+└─────────────────────────────────────────────────────────────────────────────────────────┘
+Particle containers:
+┌─────────────────────────────────────────────────────────────────────────────────────────┐
+│      Name  Kf-code  Constituents                                                        │
+├─────────────────────────────────────────────────────────────────────────────────────────┤
+│         l       90  e-, e+, mu-, mu+, tau-, tau+                                        │
+│         v       91  ve, veb, vmu, vmub, vtau, vtaub                                     │
+│         f       92  d, db, u, ub, s, sb, c, cb, b, bb, e-, e+, mu-, mu+,                │
+│                     tau-, tau+, ve, veb, vmu, vmub, vtau, vtaub                         │
+│         j       93  d, db, u, ub, s, sb, c, cb, b, bb, G                                │
+│         Q       94  d, db, u, ub, s, sb, c, cb, b, bb                                   │
+│       ewj       98  d, db, u, ub, s, sb, c, cb, b, bb, G, P                             │
+└─────────────────────────────────────────────────────────────────────────────────────────┘
+Initializing primordial transverse momentum ...
+Initializing remnants ...
+  Hard process: P+ (Hadron) + P+ (Hadron)
+Initializing showers ...
+Initializing matrix elements for the hard processes ...
+Initializing Comix ...
+Massive PS flavours for Comix: (c,cb,b,bb,e-,e+,mu-,mu+,tau-,tau+)
+Massive PS flavours for Amegic: (c,cb,b,bb,e-,e+,mu-,mu+,tau-,tau+)
+Massive PS flavours for Internal: (c,cb,b,bb,e-,e+,mu-,mu+,tau-,tau+)
+Building processes (3 ME generators, 1 process blocks) ...
+Setting up processes ... done (72 MB, 0s/0s)
+Performing tests ... done (72 MB, 0s/0s)
+Initializing scales done (72 MB, 0s/0s)
+Initializing the beam remnants ...
+Multiple interactions initialized
+  id = 2, name = None, type = 0
+Underlying event/multiple interactions initialized
+  MI[2]: on = 0 (type = 0, None)
+Initialized fragmentation
+Initialized soft photons
+Initialized on-the-fly reweighting
+===================================================================
+Start calculating the hard cross sections. This may take some time.
+Calculating xs for '2_2__j__j__t__tb' (Comix) ...
+Integration parameters: n_{min} = 5000, N_{opt} = 10, N_{max} = 1, exponent = 0.5
+Starting the calculation at 22:23:07. Lean back and enjoy ... .
+2.62497 pb +- ( 0.251072 pb = 9.56476 % ) 5000 ( 5032 -> 99.3 % )
+2.61087 pb +- ( 0.174875 pb = 6.69796 % ) 12071 ( 12152 -> 99.3 % )
+2.63975 pb +- ( 0.0911656 pb = 3.45357 % ) 22070 ( 22184 -> 99.6 % )
+2.5729 pb +- ( 0.0546138 pb = 2.12265 % ) 36210 ( 36328 -> 99.9 % )
+2.55053 pb +- ( 0.0363354 pb = 1.42462 % ) 56206 ( 56326 -> 99.9 % )
+2.56771 pb +- ( 0.0258173 pb = 1.00546 % ) 84484 ( 84606 -> 99.9 % )
+2.56637 pb +- ( 0.0188344 pb = 0.733895 % ) 124475 ( 124597 -> 100 % )
+2.55838 pb +- ( 0.01414 pb = 0.552693 % ) 181030 ( 181152 -> 100 % )
+2.55125 pb +- ( 0.0108363 pb = 0.424745 % ) 261010 ( 261132 -> 100 % )
+2.54902 pb +- ( 0.00845779 pb = 0.331805 % ) 374118 ( 374240 -> 100 % )
+2.5467 pb +- ( 0.00713337 pb = 0.280102 % ) 487226 ( 487348 -> 100 % )
+2_2__j__j__t__tb : 2.5467 pb +- ( 0.00713337 pb = 0.280102 % )  exp. eff: 1.53227 %
+  reduce max for 2_2__j__j__t__tb to 0.562312 ( eps = 0.001 -> exp. eff 0.0272495 ) 
+Calculating the hard cross sections has been successful.
+====================================================================
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ SHERPA generates events with the following structure:                        │
+│ Event generation          Partially unweighted                               │
+│ Perturbative              Signal_Processes                                   │
+│ Perturbative              Minimum_Bias: None                                 │
+│ Perturbative              Hard_Decays                                        │
+│ Perturbative              Jet_Evolution:CSS                                  │
+│ Perturbative              Lepton_FS_QED_Corrections:Photons                  │
+│ Perturbative              Multiple_Interactions: None                        │
+│ Hadronization             Beam_Remnants: Parametrised                        │
+│ Hadronization             Hadronization: None                                │
+│ Hadronization             Hadron_Decays                                      │
+│ Userhook                  None                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+  -------------------------------------------------
+Blob [0]( 7, Bunch                      ,  from Beam 0, 1 -> 1 @ (0,0,0,0), none
+Incoming particles :
+[a] 2 P+                   17 (     ->    7) [( 6.5000e+03, 0.0000e+00, 0.0000e+00, 6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 0
+Outgoing particles :
+[a] 2 P+                   17 (   7 ->    4) [( 6.5000e+03, 0.0000e+00, 0.0000e+00, 6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 0
+
+Blob [0]( 6, Bunch                      ,  from Beam 1, 1 -> 1 @ (0,0,0,0), none
+Incoming particles :
+[a] 2 P+                   18 (     ->    6) [( 6.5000e+03, 0.0000e+00, 0.0000e+00,-6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 1
+Outgoing particles :
+[a] 2 P+                   18 (   6 ->    5) [( 6.5000e+03, 0.0000e+00, 0.0000e+00,-6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 1
+
+Blob [16]( 5, Beam                       ,  from Beam 1, 1 -> 2 @ (0,0,0,0), none
+Incoming particles :
+[a] 2 P+                   18 (   6 ->    5) [( 6.5000e+03, 0.0000e+00, 0.0000e+00,-6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 1
+Outgoing particles :
+[I] 1 u                     9 (   5 ->    3) [( 1.1739e+03, 6.3760e-15,-8.8284e-15,-1.1739e+03), p^2=-5.3385e-10, m= 0.0000e+00] (769,  0) 1
+[B] 1 ud_0                 20 (   5 ->    3) [( 5.3261e+03,-6.3760e-15, 8.8284e-15,-5.3261e+03), p^2= 7.2136e-01, m= 5.7933e-01] (  0,769) 1
+
+Blob [16]( 4, Beam                       ,  from Beam 0, 1 -> 2 @ (0,0,0,0), none
+Incoming particles :
+[a] 2 P+                   17 (   7 ->    4) [( 6.5000e+03, 0.0000e+00, 0.0000e+00, 6.5000e+03), p^2= 8.8035e-01, m= 9.3827e-01] (  0,  0) 0
+Outgoing particles :
+[I] 1 u                     5 (   4 ->    3) [( 5.1563e+02, 0.0000e+00, 0.0000e+00, 5.1563e+02), p^2= 3.5172e-10, m= 0.0000e+00] (761,  0) 0
+[B] 1 ud_0                 19 (   4 ->    3) [( 5.9844e+03, 0.0000e+00, 0.0000e+00, 5.9844e+03), p^2= 8.1052e-01, m= 5.7933e-01] (  0,761) 0
+
+Blob [96]( 3, Soft Collision             , 4 -> 4 @ (0,0,0,0), none
+Incoming particles :
+[I] 1 u                     5 (   4 ->    3) [( 5.1563e+02, 0.0000e+00, 0.0000e+00, 5.1563e+02), p^2= 3.5172e-10, m= 0.0000e+00] (761,  0) 0
+[B] 1 ud_0                 19 (   4 ->    3) [( 5.9844e+03, 0.0000e+00, 0.0000e+00, 5.9844e+03), p^2= 8.1052e-01, m= 5.7933e-01] (  0,761) 0
+[I] 1 u                     9 (   5 ->    3) [( 1.1739e+03, 6.3760e-15,-8.8284e-15,-1.1739e+03), p^2=-5.3385e-10, m= 0.0000e+00] (769,  0) 1
+[B] 1 ud_0                 20 (   5 ->    3) [( 5.3261e+03,-6.3760e-15, 8.8284e-15,-5.3261e+03), p^2= 7.2136e-01, m= 5.7933e-01] (  0,769) 1
+Outgoing particles :
+[I] 1 u                     5 (   3 ->    2) [( 5.1563e+02, 7.1324e-01, 1.0452e-01, 5.1563e+02), p^2= 2.5000e-05, m= 5.0000e-03] (761,  0) 0
+[I] 1 u                     9 (   3 ->    2) [( 1.1739e+03,-1.3648e-01, 6.3670e-02,-1.1739e+03), p^2= 2.5000e-05, m= 5.0000e-03] (769,  0) 1
+[B] 1 ud_0                 19 (   3 ->     ) [( 5.9844e+03,-7.1324e-01,-1.0452e-01, 5.9844e+03), p^2= 3.3562e-01, m= 5.7933e-01] (  0,761) 0
+[B] 1 ud_0                 20 (   3 ->     ) [( 5.3261e+03, 1.3648e-01,-6.3670e-02,-5.3261e+03), p^2= 3.3562e-01, m= 5.7933e-01] (  0,769) 1
+
+Blob [0]( 1, Signal Process             , 2 -> 2 @ (0,0,0,0), 2_2__j__j__t__tb
+Incoming particles :
+[G] 2 b                     1 (   2 ->    1) [( 5.3590e+01, 0.0000e+00, 0.0000e+00, 5.3590e+01), p^2= 0.0000e+00, m= 0.0000e+00] (  0,  0)
+[G] 2 bb                    2 (   2 ->    1) [( 8.4645e+02,-0.0000e+00,-0.0000e+00,-8.4645e+02), p^2= 0.0000e+00, m= 0.0000e+00] (  0,  0)
+Outgoing particles :
+[H] 2 t                     3 (   1 ->    2) [( 4.5161e+02, 9.2374e+01,-8.4095e+01,-3.9823e+02), p^2= 2.9756e+04, m= 1.7250e+02] (  0,  0)
+[H] 2 tb                    4 (   1 ->    2) [( 4.4844e+02,-9.2374e+01, 8.4095e+01,-3.9463e+02), p^2= 2.9756e+04, m= 1.7250e+02] (  0,  0)
+Data_Container:
+   * Decay_Info ({NULL})
+   * Enhance (1)
+   * Factorisation_Scale (3.062e+04)
+   * Factorization_Scale (3.062e+04)
+   * MEWeight (0.8375)
+   * MEWeightInfo (0x55ca6d71a0b8)
+   * MI_Scale (175)
+   * NLOOrder ((0,0))
+   * NLOType ()
+   * Orders ((0,2))
+   * PDFInfo ( pdf1 = (5,0.008245,175:0.2951) ,  pdf2 = (-5,0.1302,175:0.01181))
+   * Renormalization_Scale (3.062e+04)
+   * Trials (80)
+   * Weight_Norm (93.46)
+   * WeightsMap (93.46 (nominals prefactor = 1):
+ME
+Nominal=1
+
+PS
+Nominal=1
+
+PS_QCUT
+Nominal=1
+
+)
+
+Blob [32]( 2, Shower                     , 4 -> 12 @ (0,0,0,0), CSSHOWER++1.0
+Incoming particles :
+[H] 2 t                     3 (   1 ->    2) [( 4.5161e+02, 9.2374e+01,-8.4095e+01,-3.9823e+02), p^2= 2.9756e+04, m= 1.7250e+02] (  0,  0)
+[H] 2 tb                    4 (   1 ->    2) [( 4.4844e+02,-9.2374e+01, 8.4095e+01,-3.9463e+02), p^2= 2.9756e+04, m= 1.7250e+02] (  0,  0)
+[I] 1 u                     5 (   3 ->    2) [( 5.1563e+02, 7.1324e-01, 1.0452e-01, 5.1563e+02), p^2= 2.5000e-05, m= 5.0000e-03] (761,  0) 0
+[I] 1 u                     9 (   3 ->    2) [( 1.1739e+03,-1.3648e-01, 6.3670e-02,-1.1739e+03), p^2= 2.5000e-05, m= 5.0000e-03] (769,  0) 1
+Outgoing particles :
+[G] 2 b                     1 (   2 ->    1) [( 5.3590e+01, 0.0000e+00, 0.0000e+00, 5.3590e+01), p^2= 0.0000e+00, m= 0.0000e+00] (  0,  0)
+[G] 2 bb                    2 (   2 ->    1) [( 8.4645e+02,-0.0000e+00,-0.0000e+00,-8.4645e+02), p^2= 0.0000e+00, m= 0.0000e+00] (  0,  0)
+[F] 1 u                     6 (   2 ->     ) [( 1.8300e+02,-1.2939e+00,-1.0731e+00, 1.8299e+02), p^2= 3.8803e-11, m= 5.0000e-03] (768,  0)
+[F] 1 G                     7 (   2 ->     ) [( 1.2702e+02,-8.3373e-01,-3.0998e+00, 1.2697e+02), p^2= 4.1371e-11, m= 0.0000e+00] (766,768)
+[F] 1 bb                    8 (   2 ->     ) [( 1.4424e+02,-5.3063e-01, 6.0329e+00, 1.4403e+02), p^2= 2.4206e+01, m= 4.9200e+00] (  0,766)
+[F] 1 G                    10 (   2 ->     ) [( 1.1388e+02,-3.9940e+00,-5.6577e-01,-1.1381e+02), p^2=-2.6712e-13, m= 0.0000e+00] (769,764)
+[F] 1 u                    11 (   2 ->     ) [( 1.0288e+01, 1.6650e-01, 5.7257e-01,-1.0271e+01), p^2=-1.9940e-13, m= 5.0000e-03] (765,  0)
+[F] 1 G                    12 (   2 ->     ) [( 1.0407e+01, 8.3610e+00, 2.3296e-01, 6.1931e+00), p^2= 6.9076e-13, m= 0.0000e+00] (761,767)
+[F] 1 G                    13 (   2 ->     ) [( 8.4445e+00,-2.4494e+00, 3.1694e+00,-7.4341e+00), p^2= 1.1138e-11, m= 0.0000e+00] (767,765)
+[F] 1 b                    14 (   2 ->     ) [( 1.0312e+02,-2.8230e+01,-2.8052e+01,-9.5009e+01), p^2= 2.4206e+01, m= 4.9200e+00] (764,  0)
+[F] 1 t                    15 (   2 ->     ) [( 5.0041e+02, 1.0711e+02,-7.2587e+01,-4.5156e+02), p^2= 2.9756e+04, m= 1.7250e+02] (762,  0)
+[F] 1 tb                   16 (   2 ->     ) [( 4.8876e+02,-7.7731e+01, 9.5539e+01,-4.4041e+02), p^2= 2.9756e+04, m= 1.7250e+02] (  0,762)
+
+  -------------------------------------------------
+Sherpa : Passed 1 events.
+  Event 1 ( 0 s total ) = -1.234e+06 evts/day                    
+Summarizing the run may take some time ...
+┌────────────────────────────────────────────────────────────────────────────┐
+│ Nominal or variation name     XS [pb]      RelDev  AbsErr [pb]      RelErr │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Nominal                       1.16823         0 %      1.16823       100 % │
+└────────────────────────────────────────────────────────────────────────────┘
+Event generation statistics:
+  Generated events: 1
+┌──────────────────────────────────────────────────────────┐
+│ Please cite the publications listed in 'References.tex'. │
+└──────────────────────────────────────────────────────────┘
+Time: 58s on Sun Dec 27 22:24:04 2026
+  (User: 16s, System: 0s, Children User: 0s, Children System: 0s)

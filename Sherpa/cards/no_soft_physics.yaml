@@ -1,0 +1,3 @@
+# Parton-level final state: no multiple interactions and no hadronization.
+MI_HANDLER: None
+FRAGMENTATION: Off

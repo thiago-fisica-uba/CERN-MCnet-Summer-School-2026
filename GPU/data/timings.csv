@@ -1,0 +1,241 @@
+backend,threads,layout,histogram,n,batch_size,task,best_ns,median_ns
+serial,1,aos,sort,4,1,random numbers,116.4,186
+serial,1,aos,sort,4,1,momenta,199,663.5
+serial,1,aos,sort,4,1,weights,36.82,50.49
+serial,1,aos,sort,4,1,histograms,911.7,1618
+serial,1,aos,sort,4,1,total,2191,2970
+serial,1,aos,sort,4,10,random numbers,82.05,136.5
+serial,1,aos,sort,4,10,momenta,147.8,528.5
+serial,1,aos,sort,4,10,weights,6.859,8.717
+serial,1,aos,sort,4,10,histograms,110.9,528.5
+serial,1,aos,sort,4,10,total,779.7,1051
+serial,1,aos,sort,4,100,random numbers,78,111.6
+serial,1,aos,sort,4,100,momenta,130.5,546.3
+serial,1,aos,sort,4,100,weights,3.905,5.16
+serial,1,aos,sort,4,100,histograms,77.65,280.6
+serial,1,aos,sort,4,100,total,707.2,934.8
+serial,1,aos,sort,4,1000,random numbers,70.08,76.56
+serial,1,aos,sort,4,1000,momenta,124.5,136
+serial,1,aos,sort,4,1000,weights,3.411,3.811
+serial,1,aos,sort,4,1000,histograms,65.73,73.44
+serial,1,aos,sort,4,1000,total,263.7,289.3
+serial,1,aos,sort,4,10000,random numbers,68.92,78.02
+serial,1,aos,sort,4,10000,momenta,127,141.3
+serial,1,aos,sort,4,10000,weights,5.356,6.449
+serial,1,aos,sort,4,10000,histograms,66.69,74.95
+serial,1,aos,sort,4,10000,total,268.5,301.2
+serial,1,aos,sort,4,100000,random numbers,65.82,172.8
+serial,1,aos,sort,4,100000,momenta,188.4,306.1
+serial,1,aos,sort,4,100000,weights,10.55,11.86
+serial,1,aos,sort,4,100000,histograms,113.5,204
+serial,1,aos,sort,4,100000,total,460.7,686.7
+serial,1,soa,sort,4,1,random numbers,127,386.4
+serial,1,soa,sort,4,1,momenta,206.2,497.8
+serial,1,soa,sort,4,1,weights,46.08,55.42
+serial,1,soa,sort,4,1,histograms,613.7,1648
+serial,1,soa,sort,4,1,total,2137,3109
+serial,1,soa,sort,4,10,random numbers,85.9,144.8
+serial,1,soa,sort,4,10,momenta,149.1,465.6
+serial,1,soa,sort,4,10,weights,8.288,11.7
+serial,1,soa,sort,4,10,histograms,136.1,404.9
+serial,1,soa,sort,4,10,total,815.7,1215
+serial,1,soa,sort,4,100,random numbers,81,283.3
+serial,1,soa,sort,4,100,momenta,142.7,454.4
+serial,1,soa,sort,4,100,weights,4.708,7.838
+serial,1,soa,sort,4,100,histograms,83.54,293.3
+serial,1,soa,sort,4,100,total,521.3,1091
+serial,1,soa,sort,4,1000,random numbers,79.2,100.3
+serial,1,soa,sort,4,1000,momenta,137.5,187.6
+serial,1,soa,sort,4,1000,weights,4.381,6.01
+serial,1,soa,sort,4,1000,histograms,74.38,95.56
+serial,1,soa,sort,4,1000,total,297,397.9
+serial,1,soa,sort,4,10000,random numbers,80.25,81.51
+serial,1,soa,sort,4,10000,momenta,143.8,147.1
+serial,1,soa,sort,4,10000,weights,5.202,5.702
+serial,1,soa,sort,4,10000,histograms,77.88,86.28
+serial,1,soa,sort,4,10000,total,309,318.3
+serial,1,soa,sort,4,100000,random numbers,123.7,203.2
+serial,1,soa,sort,4,100000,momenta,275.1,367
+serial,1,soa,sort,4,100000,weights,9.286,10.26
+serial,1,soa,sort,4,100000,histograms,163.9,208.7
+serial,1,soa,sort,4,100000,total,578.6,778.6
+serial,1,aos,sort,2,200,random numbers,32.99,84.24
+serial,1,aos,sort,2,200,momenta,59.94,118.7
+serial,1,aos,sort,2,200,weights,1.81,2.316
+serial,1,aos,sort,2,200,histograms,36.19,43.47
+serial,1,aos,sort,2,200,total,131.5,533.3
+serial,1,soa,sort,2,200,random numbers,40.7,60.06
+serial,1,soa,sort,2,200,momenta,75.02,282.5
+serial,1,soa,sort,2,200,weights,2.039,2.578
+serial,1,soa,sort,2,200,histograms,40.73,55.49
+serial,1,soa,sort,2,200,total,161,479.3
+serial,1,aos,sort,2,5000,random numbers,32.25,39.06
+serial,1,aos,sort,2,5000,momenta,61.21,68.95
+serial,1,aos,sort,2,5000,weights,1.593,1.833
+serial,1,aos,sort,2,5000,histograms,32.19,36.13
+serial,1,aos,sort,2,5000,total,127.2,145.9
+serial,1,soa,sort,2,5000,random numbers,36.02,40.38
+serial,1,soa,sort,2,5000,momenta,63.66,71.89
+serial,1,soa,sort,2,5000,weights,1.639,1.861
+serial,1,soa,sort,2,5000,histograms,32.58,38.1
+serial,1,soa,sort,2,5000,total,133.9,152.2
+serial,1,aos,sort,10,200,random numbers,196.9,721.5
+serial,1,aos,sort,10,200,momenta,345.3,783.3
+serial,1,aos,sort,10,200,weights,11.08,14.34
+serial,1,aos,sort,10,200,histograms,179.6,563.4
+serial,1,aos,sort,10,200,total,1358,2005
+serial,1,soa,sort,10,200,random numbers,201.9,416.6
+serial,1,soa,sort,10,200,momenta,419.2,1054
+serial,1,soa,sort,10,200,weights,13.79,17.15
+serial,1,soa,sort,10,200,histograms,194.1,607.8
+serial,1,soa,sort,10,200,total,1379,2050
+serial,1,aos,sort,10,5000,random numbers,158.2,196.1
+serial,1,aos,sort,10,5000,momenta,279.9,338.4
+serial,1,aos,sort,10,5000,weights,15.03,17.33
+serial,1,aos,sort,10,5000,histograms,150.3,184.7
+serial,1,aos,sort,10,5000,total,603.9,738.3
+serial,1,soa,sort,10,5000,random numbers,168.1,203.1
+serial,1,soa,sort,10,5000,momenta,317.8,380.4
+serial,1,soa,sort,10,5000,weights,13.67,16.82
+serial,1,soa,sort,10,5000,histograms,189.3,203.8
+serial,1,soa,sort,10,5000,total,688.8,802.3
+serial,1,soa,sort,2,5040,random numbers,33.33,40.37
+serial,1,soa,sort,2,5040,momenta,59.16,71.78
+serial,1,soa,sort,2,5040,weights,1.516,1.864
+serial,1,soa,sort,2,5040,histograms,31.87,36.94
+serial,1,soa,sort,2,5040,total,125.9,150.9
+openmp,2,soa,sort,2,5040,random numbers,18.29,1802
+openmp,2,soa,sort,2,5040,momenta,34.36,1586
+openmp,2,soa,sort,2,5040,weights,1.283,1567
+openmp,2,soa,sort,2,5040,histograms,17.65,1556
+openmp,2,soa,sort,2,5040,total,71.63,6815
+thrust,2,soa,sort,2,5040,random numbers,20.35,1934
+thrust,2,soa,sort,2,5040,momenta,38.06,1798
+thrust,2,soa,sort,2,5040,weights,1.323,1067
+thrust,2,soa,sort,2,5040,histograms,84.33,7.142e+04
+thrust,2,soa,sort,2,5040,total,144.1,7.803e+04
+serial,1,soa,sort,3,3360,random numbers,53.44,59.92
+serial,1,soa,sort,3,3360,momenta,93.19,105
+serial,1,soa,sort,3,3360,weights,2.824,3.164
+serial,1,soa,sort,3,3360,histograms,50.87,57.35
+serial,1,soa,sort,3,3360,total,200.3,224.9
+openmp,2,soa,sort,3,3360,random numbers,30.22,2935
+openmp,2,soa,sort,3,3360,momenta,53.95,2429
+openmp,2,soa,sort,3,3360,weights,2.198,2382
+openmp,2,soa,sort,3,3360,histograms,28.74,3551
+openmp,2,soa,sort,3,3360,total,115.1,1.197e+04
+thrust,2,soa,sort,3,3360,random numbers,30.33,52.98
+thrust,2,soa,sort,3,3360,momenta,55.42,95.99
+thrust,2,soa,sort,3,3360,weights,2.246,4.546
+thrust,2,soa,sort,3,3360,histograms,131.5,174
+thrust,2,soa,sort,3,3360,total,219.7,320.7
+serial,1,soa,sort,4,2520,random numbers,77.04,79.39
+serial,1,soa,sort,4,2520,momenta,134.7,138.8
+serial,1,soa,sort,4,2520,weights,4.245,4.378
+serial,1,soa,sort,4,2520,histograms,72.52,76.52
+serial,1,soa,sort,4,2520,total,290.4,299.2
+openmp,2,soa,sort,4,2520,random numbers,63.25,3534
+openmp,2,soa,sort,4,2520,momenta,113.2,4675
+openmp,2,soa,sort,4,2520,weights,4.953,4225
+openmp,2,soa,sort,4,2520,histograms,61.48,4754
+openmp,2,soa,sort,4,2520,total,243.9,1.583e+04
+thrust,2,soa,sort,4,2520,random numbers,54.75,6322
+thrust,2,soa,sort,4,2520,momenta,105.4,6377
+thrust,2,soa,sort,4,2520,weights,5.115,5202
+thrust,2,soa,sort,4,2520,histograms,206,1.508e+05
+thrust,2,soa,sort,4,2520,total,371.2,1.67e+05
+serial,1,soa,sort,5,2016,random numbers,81.5,99
+serial,1,soa,sort,5,2016,momenta,142.8,174.6
+serial,1,soa,sort,5,2016,weights,5.044,6.172
+serial,1,soa,sort,5,2016,histograms,77.59,96.19
+serial,1,soa,sort,5,2016,total,306.9,376.7
+openmp,2,soa,sort,5,2016,random numbers,49.84,4423
+openmp,2,soa,sort,5,2016,momenta,89.44,4796
+openmp,2,soa,sort,5,2016,weights,4.381,4695
+openmp,2,soa,sort,5,2016,histograms,53.57,5703
+openmp,2,soa,sort,5,2016,total,197.2,1.796e+04
+thrust,2,soa,sort,5,2016,random numbers,67.8,6019
+thrust,2,soa,sort,5,2016,momenta,130.8,7983
+thrust,2,soa,sort,5,2016,weights,6.648,7788
+thrust,2,soa,sort,5,2016,histograms,259.7,1.885e+05
+thrust,2,soa,sort,5,2016,total,467.7,2.084e+05
+serial,1,soa,sort,6,1680,random numbers,114.9,143.6
+serial,1,soa,sort,6,1680,momenta,194.8,251.2
+serial,1,soa,sort,6,1680,weights,7.231,10.36
+serial,1,soa,sort,6,1680,histograms,110.5,148.2
+serial,1,soa,sort,6,1680,total,427.4,556.3
+openmp,2,soa,sort,6,1680,random numbers,59.97,7128
+openmp,2,soa,sort,6,1680,momenta,102.7,7139
+openmp,2,soa,sort,6,1680,weights,5.63,6418
+openmp,2,soa,sort,6,1680,histograms,61.05,7142
+openmp,2,soa,sort,6,1680,total,229.4,2.637e+04
+thrust,2,soa,sort,6,1680,random numbers,58.11,9566
+thrust,2,soa,sort,6,1680,momenta,103.3,9612
+thrust,2,soa,sort,6,1680,weights,5.802,9345
+thrust,2,soa,sort,6,1680,histograms,273.6,2.738e+05
+thrust,2,soa,sort,6,1680,total,440.8,3.071e+05
+serial,1,soa,sort,7,1440,random numbers,129.9,154.8
+serial,1,soa,sort,7,1440,momenta,225.3,272.1
+serial,1,soa,sort,7,1440,weights,9.304,12.76
+serial,1,soa,sort,7,1440,histograms,125.2,168
+serial,1,soa,sort,7,1440,total,489.6,607.7
+openmp,2,soa,sort,7,1440,random numbers,69.98,8121
+openmp,2,soa,sort,7,1440,momenta,122.5,8002
+openmp,2,soa,sort,7,1440,weights,7.139,8037
+openmp,2,soa,sort,7,1440,histograms,70.12,8335
+openmp,2,soa,sort,7,1440,total,269.7,3.312e+04
+thrust,2,soa,sort,7,1440,random numbers,72.77,8410
+thrust,2,soa,sort,7,1440,momenta,127.4,8642
+thrust,2,soa,sort,7,1440,weights,7.081,1.077e+04
+thrust,2,soa,sort,7,1440,histograms,314.5,2.611e+05
+thrust,2,soa,sort,7,1440,total,521.8,2.888e+05
+serial,1,soa,sort,8,1260,random numbers,153,188.4
+serial,1,soa,sort,8,1260,momenta,260.7,338.9
+serial,1,soa,sort,8,1260,weights,9.44,14.18
+serial,1,soa,sort,8,1260,histograms,149.2,192.6
+serial,1,soa,sort,8,1260,total,573.7,776.9
+openmp,2,soa,sort,8,1260,random numbers,79.77,6417
+openmp,2,soa,sort,8,1260,momenta,138.8,9520
+openmp,2,soa,sort,8,1260,weights,8.491,7046
+openmp,2,soa,sort,8,1260,histograms,84.04,9520
+openmp,2,soa,sort,8,1260,total,311.6,3.748e+04
+thrust,2,soa,sort,8,1260,random numbers,82.17,1.277e+04
+thrust,2,soa,sort,8,1260,momenta,143.3,1.275e+04
+thrust,2,soa,sort,8,1260,weights,9.675,1.245e+04
+thrust,2,soa,sort,8,1260,histograms,368.9,3.619e+05
+thrust,2,soa,sort,8,1260,total,604,4.061e+05
+serial,1,soa,sort,9,1120,random numbers,145.8,177
+serial,1,soa,sort,9,1120,momenta,247.5,300.4
+serial,1,soa,sort,9,1120,weights,11.34,13.68
+serial,1,soa,sort,9,1120,histograms,139.2,171
+serial,1,soa,sort,9,1120,total,543.9,661.2
+openmp,2,soa,sort,9,1120,random numbers,89.61,7222
+openmp,2,soa,sort,9,1120,momenta,153.6,7292
+openmp,2,soa,sort,9,1120,weights,10.33,4899
+openmp,2,soa,sort,9,1120,histograms,88.76,7141
+openmp,2,soa,sort,9,1120,total,342.3,3.19e+04
+thrust,2,soa,sort,9,1120,random numbers,92.43,1.434e+04
+thrust,2,soa,sort,9,1120,momenta,162.4,1.284e+04
+thrust,2,soa,sort,9,1120,weights,12.13,6913
+thrust,2,soa,sort,9,1120,histograms,409.6,3.357e+05
+thrust,2,soa,sort,9,1120,total,676.6,3.691e+05
+serial,1,soa,sort,10,1008,random numbers,196.3,196.6
+serial,1,soa,sort,10,1008,momenta,326.9,331.9
+serial,1,soa,sort,10,1008,weights,13.97,14.22
+serial,1,soa,sort,10,1008,histograms,183.9,193
+serial,1,soa,sort,10,1008,total,723.2,734.7
+openmp,2,soa,sort,10,1008,random numbers,99.66,7942
+openmp,2,soa,sort,10,1008,momenta,166.3,8091
+openmp,2,soa,sort,10,1008,weights,10.83,7937
+openmp,2,soa,sort,10,1008,histograms,96.11,1.191e+04
+openmp,2,soa,sort,10,1008,total,373.3,4.22e+04
+thrust,2,soa,sort,10,1008,random numbers,103.1,7946
+thrust,2,soa,sort,10,1008,momenta,176.7,1.593e+04
+thrust,2,soa,sort,10,1008,weights,11.57,3950
+thrust,2,soa,sort,10,1008,histograms,444.5,3.77e+05
+thrust,2,soa,sort,10,1008,total,736.8,4.242e+05
+thrust,2,soa,atomic,4,2520,random numbers,40.22,2835
+thrust,2,soa,atomic,4,2520,momenta,73.31,4790
+thrust,2,soa,atomic,4,2520,weights,3.264,4547
+thrust,2,soa,atomic,4,2520,histograms,425.6,545.5
+thrust,2,soa,atomic,4,2520,total,606,2.138e+04

@@ -1,0 +1,7 @@
+# e+ e- at 206 GeV, each beam radiates a Weizsaecker-Williams photon
+read snippets/EECollider.in
+set /Herwig/EventHandlers/EventHandler:LuminosityFunction:Energy 206*GeV
+set /Herwig/Particles/e+:PDF /Herwig/Partons/WWPDF
+set /Herwig/Particles/e-:PDF /Herwig/Partons/WWPDF
+# EECollider.in removes the cuts on the leptons; this one is needed for the comparison with the formula
+insert /Herwig/Cuts/Cuts:OneCuts[0] /Herwig/Cuts/LeptonKtCut

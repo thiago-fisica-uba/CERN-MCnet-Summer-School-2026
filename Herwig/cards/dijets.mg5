@@ -1,0 +1,25 @@
+# p p > j j at 7 TeV in three exclusive slices of the transverse momentum
+set automatic_html_opening False
+set auto_update 0
+generate p p > j j
+output dijets -nojpeg
+launch dijets -n soft
+set ebeam 3500
+set pdlabel lhapdf
+set lhaid 316200
+set etaj 5
+set ptj 20
+set ptjmax 60
+set nevents 50000
+set iseed 11
+set use_syst False
+launch dijets -n medium
+set ptj 60
+set ptjmax 200
+set nevents 30000
+set iseed 12
+launch dijets -n hard
+set ptj 200
+set ptjmax -1
+set nevents 30000
+set iseed 13

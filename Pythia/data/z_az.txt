@@ -1,0 +1,24 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | f fbar -> gamma*/Z0                            221 |      739942     200000     200000 |   1.626e-06  2.203e-09 |
+ |                                                    |                                   |                        |
+ | sum                                                |      739942     200000     200000 |   1.626e-06  2.203e-09 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |      3   Error in SimpleSpaceShower::pT2nearThreshold: stuck in loop                                            | 
+ |     19   Warning in MultipartonInteractions::pTnext: weight above unity                                         | 
+ |   1555   Warning in SimpleSpaceShower::pT2nextQCD: small daughter PDF                                           | 
+ |  17185   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 200000, failed: 0, cross section: 1.626e-06 +- 2.203e-09 mb, time: 1.634e+03 s

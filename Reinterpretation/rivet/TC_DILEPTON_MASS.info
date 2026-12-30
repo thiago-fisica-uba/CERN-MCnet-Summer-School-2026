@@ -1,0 +1,17 @@
+Name: TC_DILEPTON_MASS
+Year: 2026
+Summary: Mass of a dressed lepton pair
+Experiment: NONE
+Collider: LHC
+Status: UNVALIDATED
+Reentrant: true
+Authors:
+ - Thiago Corte
+References: []
+RunInfo: Proton-proton collisions with a leptonically decaying Z boson (or a Z').
+Beams: [p+, p+]
+Energies: [[6500,6500]]
+Description:
+  'Events with exactly one same-flavor, opposite-charge pair of prompt leptons, dressed with photons within R = 0.1, with transverse momentum above 10 GeV and pseudorapidity below 2.5. LMODE selects one flavor.'
+Options:
+ - LMODE=EL,MU

@@ -1,0 +1,16 @@
+# Non-diffractive minimum bias at 7 TeV. snippets/MB.in names CT14lo, so its content is written here with another PDF set
+read snippets/PPCollider.in
+set /Herwig/EventHandlers/EventHandler:LuminosityFunction:Energy 7000*GeV
+set /Herwig/EventHandlers/EventHandler:CascadeHandler NULL
+clear /Herwig/EventHandlers/EventHandler:SubProcessHandlers[0]
+set /Herwig/EventHandlers/EventHandler:Cuts /Herwig/Cuts/MinBiasCuts
+set /Herwig/UnderlyingEvent/MPIHandler:IdenticalToUE 0
+set /Herwig/Shower/ShowerHandler:SplitHardProcess No
+cd /Herwig/MatrixElements
+set MEMinBias:MPIHandler /Herwig/UnderlyingEvent/MPIHandler
+cp SubProcess QCDMinBias
+set QCDMinBias:CascadeHandler /Herwig/Shower/ShowerHandler
+set QCDMinBias:CascadeHandler:MPIHandler /Herwig/UnderlyingEvent/MPIHandler
+set QCDMinBias:DecayHandler /Herwig/Decays/DecayHandler
+insert QCDMinBias:MatrixElements[0] MEMinBias
+insert /Herwig/EventHandlers/EventHandler:SubProcessHandlers[0] QCDMinBias

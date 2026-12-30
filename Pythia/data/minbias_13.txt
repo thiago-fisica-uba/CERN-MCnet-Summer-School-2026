@@ -1,0 +1,35 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | non-diffractive                                101 |       72389      72389      72389 |   5.642e+01  0.000e+00 |
+ | A B -> X B single diffractive                  103 |        8225       8225       8225 |   6.416e+00  0.000e+00 |
+ | A B -> A X single diffractive                  104 |        8268       8268       8268 |   6.416e+00  0.000e+00 |
+ | A B -> X X double diffractive                  105 |       11118      11118      11118 |   8.798e+00  0.000e+00 |
+ |                                                    |                                   |                        |
+ | sum                                                |      100000     100000     100000 |   7.805e+01  0.000e+00 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |     49   Error in Pythia::next: hadronLevel failed; try again                                                   | 
+ |     20   Error in SimpleSpaceShower::pT2nearThreshold: stuck in loop                                            | 
+ |      2   Error in StringFragmentation::fragment: stuck in joining                                               | 
+ |     47   Error in StringFragmentation::fragmentToJunction: Too many attempts to fragment junction               | 
+ |      9   Warning in MiniStringFragmentation::ministring2two: random axis needed to break tie                    | 
+ |      2   Warning in MultipartonInteractions::init: maximum increased                                            | 
+ |      3   Warning in MultipartonInteractions::pTfirst: weight above unity                                        | 
+ |      4   Warning in MultipartonInteractions::pTnext: weight above unity                                         | 
+ |     21   Warning in Pythia::check: energy-momentum not quite conserved                                          | 
+ |      1   Warning in Pythia::check: not quite matched particle energy/momentum/mass                              | 
+ |      9   Warning in SimpleSpaceShower::pT2nextQCD: small daughter PDF                                           | 
+ |   1054   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 100000, failed: 0, cross section: 7.805e+01 +- 0.000e+00 mb, time: 7.305e+02 s

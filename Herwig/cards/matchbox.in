@@ -1,0 +1,12 @@
+# Proton-proton collisions with Matchbox. The process is given in run_all.sh and the scheme is read afterwards from Matchbox/*.in
+read snippets/Matchbox.in
+read snippets/PPCollider.in
+set /Herwig/EventHandlers/EventHandler:LuminosityFunction:Energy 13000*GeV
+read Matchbox/StandardModelLike.in
+read Matchbox/DiagonalCKM.in
+cd /Herwig/MatrixElements/Matchbox
+set Factory:OrderInAlphaS 0
+set Factory:OrderInAlphaEW 2
+set Factory:ScaleChoice Scales/LeptonPairMassScale
+set /Herwig/Cuts/ChargedLeptonPairMassCut:MinMass 60*GeV
+set /Herwig/Cuts/ChargedLeptonPairMassCut:MaxMass 120*GeV

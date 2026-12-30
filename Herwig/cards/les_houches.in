@@ -1,0 +1,20 @@
+# Events from a Les Houches file; run_all.sh sets LesHouchesReader:FileName
+library LesHouches.so
+cd /Herwig/EventHandlers
+create ThePEG::LesHouchesEventHandler LesHouchesHandler
+set LesHouchesHandler:PartonExtractor /Herwig/Partons/PPExtractor
+set LesHouchesHandler:CascadeHandler /Herwig/Shower/ShowerHandler
+set LesHouchesHandler:HadronizationHandler /Herwig/Hadronization/ClusterHadHandler
+set LesHouchesHandler:DecayHandler /Herwig/Decays/DecayHandler
+set LesHouchesHandler:WeightOption VarNegWeight
+set /Herwig/Generators/EventGenerator:EventHandler LesHouchesHandler
+create ThePEG::Cuts /Herwig/Cuts/NoCuts
+create ThePEG::LesHouchesFileReader LesHouchesReader
+set LesHouchesReader:AllowedToReOpen No
+set LesHouchesReader:InitPDFs No
+set LesHouchesReader:WeightWarnings DontWarnAboutWeights
+set LesHouchesReader:Cuts /Herwig/Cuts/NoCuts
+set LesHouchesReader:MomentumTreatment RescaleEnergy
+set LesHouchesReader:PDFA /Herwig/Partons/HardLOPDF
+set LesHouchesReader:PDFB /Herwig/Partons/HardLOPDF
+insert LesHouchesHandler:LesHouchesReaders 0 LesHouchesReader

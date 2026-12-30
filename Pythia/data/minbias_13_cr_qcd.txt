@@ -1,0 +1,43 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | non-diffractive                                101 |       28823      28823      28823 |   5.642e+01  2.963e-07 |
+ | A B -> X B single diffractive                  103 |        3300       3300       3300 |   6.416e+00  0.000e+00 |
+ | A B -> A X single diffractive                  104 |        3226       3226       3226 |   6.416e+00  0.000e+00 |
+ | A B -> X X double diffractive                  105 |        4651       4651       4651 |   8.798e+00  1.563e-08 |
+ |                                                    |                                   |                        |
+ | sum                                                |       40000      40000      40000 |   7.805e+01  2.967e-07 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |      1   Error in LundFragmentation::fragment: ministring fragmentation failed                                  | 
+ |      1   Error in MiniStringFragmentation::fragment: no 1- or 2-body state found above mass threshold           | 
+ |    560   Error in Pythia::next: hadronLevel failed; try again                                                   | 
+ |      1   Error in SimpleSpaceShower::pT2nearThreshold: stuck in loop                                            | 
+ |    310   Error in StringFragmentation::fragment: stuck in joining                                               | 
+ |    155   Error in StringFragmentation::fragmentToJunction: Too many attempts to fragment junction               | 
+ |     94   Error in StringFragmentation::fragmentToJunction: diquark too close to junction                        | 
+ |      1   Warning in HadronWidths::pickMasses: angular momentum and running widths not used                      | 
+ |    276   Warning in JunctionSplitting::checkColours: made a gluon colour singlet; redoing colours               | 
+ |    521   Warning in JunctionSplitting::checkColours: not possible to split junctions; making new colours        | 
+ |    521   Warning in JunctionSplitting::splitJunPairs: parallel junction state not allowed                       | 
+ |     18   Warning in MiniStringFragmentation::ministring2two: random axis needed to break tie                    | 
+ |      2   Warning in MultipartonInteractions::init: maximum increased                                            | 
+ |      3   Warning in MultipartonInteractions::pTnext: weight above unity                                         | 
+ |      4   Warning in Pythia::check: energy-momentum not quite conserved                                          | 
+ |      6   Warning in SimpleSpaceShower::pT2nextQCD: small daughter PDF                                           | 
+ |    407   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |      3   Warning in StringFragmentation::collinearPair: JRF finding failure, use CoM instead                    | 
+ |      3   Warning in StringFragmentation::finalRegion: random axis needed to break tie                           | 
+ |      5   Warning in StringFragmentation::perturbedJRF: small junction system, two short legs                    | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 40000, failed: 0, cross section: 7.805e+01 +- 2.967e-07 mb, time: 3.883e+02 s

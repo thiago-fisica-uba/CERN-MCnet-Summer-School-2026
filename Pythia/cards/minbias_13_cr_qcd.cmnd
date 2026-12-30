@@ -1,0 +1,32 @@
+! 13 TeV with the QCD-based model of color reconnection, mode 2 of arXiv:1505.01681
+Main:numberOfEvents = 40000
+Random:setSeed = on
+Random:seed = 15
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:eCM = 13000.
+SoftQCD:inelastic = on
+ParticleDecays:limitTau0 = on     ! particles with c tau > 10 mm are stable
+ParticleDecays:tau0Max = 10.
+
+ColourReconnection:mode = 1
+ColourReconnection:allowDoubleJunRem = off
+ColourReconnection:m0 = 0.3
+ColourReconnection:allowJunctions = on
+ColourReconnection:junctionCorrection = 1.20
+ColourReconnection:timeDilationMode = 2
+ColourReconnection:timeDilationPar = 0.18
+MultipartonInteractions:pT0Ref = 2.15
+BeamRemnants:remnantMode = 1
+BeamRemnants:saturation = 5
+StringPT:sigma = 0.335
+StringZ:aLund = 0.36
+StringZ:bLund = 0.56
+StringFlav:probQQtoQ = 0.078
+StringFlav:probStoUD = 0.2
+StringFlav:probQQ1toQQ0join = 0.0275,0.0275,0.0275,0.0275
+
+Analysis:rivet = {ATLAS_2016_I1419652,CMS_2015_I1384119}

@@ -1,0 +1,3 @@
+# Proton-proton collisions at 13 TeV. The PDF set comes from the repository made by run_all.sh
+read snippets/PPCollider.in
+set /Herwig/EventHandlers/EventHandler:LuminosityFunction:Energy 13000*GeV

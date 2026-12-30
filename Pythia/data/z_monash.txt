@@ -1,0 +1,26 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | f fbar -> gamma*/Z0                            221 |      740467     200000     200000 |   1.438e-06  1.909e-09 |
+ |                                                    |                                   |                        |
+ | sum                                                |      740467     200000     200000 |   1.438e-06  1.909e-09 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |    118   Error in SimpleSpaceShower::pT2nearThreshold: stuck in loop                                            | 
+ |      1   Warning in MultipartonInteractions::init: maximum increased                                            | 
+ |     10   Warning in MultipartonInteractions::pTnext: weight above unity                                         | 
+ |      5   Warning in Pythia::check: energy-momentum not quite conserved                                          | 
+ |    231   Warning in SimpleSpaceShower::pT2nextQCD: small daughter PDF                                           | 
+ |     24   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 200000, failed: 0, cross section: 1.438e-06 +- 1.909e-09 mb, time: 1.532e+03 s

@@ -1,0 +1,23 @@
+# Z' signals for the Contur grid in mass and coupling (kl multiplies the couplings of the sequential Z').
+set automatic_html_opening False
+import model VPrime_NLO
+define lep+ = e+ mu+
+define lep- = e- mu-
+generate p p > zp, zp > lep+ lep-
+output zp_grid
+# hadron-level events at one coupling, for the shapes and acceptances
+launch zp_grid -n shower
+shower=PYTHIA8
+set use_syst False
+set nevents 2500
+set mzp scan:[500,1000,1500,2000,3000,4000]
+set kl 0.5
+set wzp Auto
+# cross sections of the whole grid
+launch zp_grid -n sigma
+shower=OFF
+set use_syst False
+set nevents 1000
+set mzp scan:[500,1000,1500,2000,3000,4000]
+set kl scan:[0.05,0.1,0.2,0.5,1.0]
+set wzp Auto

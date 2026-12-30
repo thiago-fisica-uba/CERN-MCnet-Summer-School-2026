@@ -1,4 +1,4 @@
-# Settings shared by every run: LHC at 13 TeV and the only PDF grid available here.
+# Settings shared by every run: LHC at 13 TeV and the PDF set.
 BEAMS: 2212
 BEAM_ENERGIES: 6500
 PDF_LIBRARY: LHAPDFSherpa

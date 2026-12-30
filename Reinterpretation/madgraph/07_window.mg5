@@ -1,0 +1,18 @@
+# Direct comparison of `$ z` and `/ z` well inside the vetoed window.
+set automatic_html_opening False
+import model sm
+generate p p > mu+ mu- $ z
+output window_dollar
+launch window_dollar -n window
+set use_syst False
+set nevents 10000
+set sde_strategy 1
+set mmll 56.0
+set mmllmax 126.0
+generate p p > mu+ mu- / z
+output window_slash
+launch window_slash -n window
+set use_syst False
+set nevents 10000
+set mmll 56.0
+set mmllmax 126.0

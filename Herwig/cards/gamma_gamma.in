@@ -1,0 +1,6 @@
+# gamma gamma -> mu+ mu- with the internal matrix element
+insert /Herwig/MatrixElements/SubProcess:MatrixElements[0] /Herwig/MatrixElements/MEgg2ff
+set /Herwig/MatrixElements/MEgg2ff:Process Muon
+set /Herwig/Cuts/LeptonKtCut:MinKT 6*GeV
+set /Herwig/Cuts/Cuts:MHatMin 12*GeV
+set /Herwig/Cuts/MassCut:MinM 12*GeV

@@ -1,0 +1,10 @@
+# Elastic photons of the protons, with the Budnev form factors
+set /Herwig/Particles/p+:PDF /Herwig/Partons/BudnevPDF
+set /Herwig/Partons/PPExtractor:FirstPDF /Herwig/Partons/BudnevPDF
+set /Herwig/Partons/PPExtractor:SecondPDF /Herwig/Partons/BudnevPDF
+set /Herwig/Partons/PPExtractor:FlatSHatY 0
+set /Herwig/Shower/ShowerHandler:PDFA NULL
+set /Herwig/Shower/ShowerHandler:PDFB NULL
+set /Herwig/Cuts/Cuts:ScaleMin 0*GeV2
+set /Herwig/Cuts/Cuts:X1Min 0
+set /Herwig/Cuts/Cuts:X2Min 0

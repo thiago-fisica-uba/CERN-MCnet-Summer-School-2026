@@ -1,0 +1,19 @@
+! Z production at 7 TeV, ATLAS tune AZ (arXiv:1406.3660) with another PDF set
+Main:numberOfEvents = 200000
+Random:setSeed = on
+Random:seed = 42
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:eCM = 7000.
+WeakSingleBoson:ffbar2gmZ = on
+23:onMode = off
+23:onIfAny = 11 13
+PhaseSpace:mHatMin = 60.
+PhaseSpace:mHatMax = 120.
+HadronLevel:all = off            ! the leptons do not depend on the hadronization
+Tune:pp = 17
+PDF:pSet = 9                      ! CTEQ6.6, because CT10 (used in the tune) requires an LHAPDF grid
+Analysis:rivet = {ATLAS_2014_I1300647}

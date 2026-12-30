@@ -1,0 +1,20 @@
+! Jets from photon-photon collisions at LEP 2, direct photon from the electron, resolved photon from the positron
+Main:numberOfEvents = 60000
+Random:setSeed = on
+Random:seed = 34
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:idA = 11
+Beams:idB = -11
+Beams:eCM = 206.
+PDF:beamA2gamma = on              ! equivalent photon flux of the leptons
+PDF:beamB2gamma = on
+Photon:ProcessType = 3
+Photon:Q2max = 2.
+Photon:Wmin = 5.
+PhotonParton:all = on
+PhaseSpace:pTHatMin = 2.5
+Analysis:rivet = {OPAL_2008_I754316}

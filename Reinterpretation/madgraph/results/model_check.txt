@@ -1,0 +1,21 @@
+Lorentz invariance results:
+Process          Min element       Max element       Relative diff.    Result
+u u~ > mu+ mu-   3.0726643501e-03  3.0726643501e-03  1.9759828846e-15  Passed
+c c~ > mu+ mu-   8.0105955304e-04  8.0105955304e-04  1.8948441919e-15  Passed
+d d~ > mu+ mu-   8.8750802662e-04  8.8750802662e-04  3.0540630055e-15  Passed
+s s~ > mu+ mu-   2.4472737075e-04  2.4472737075e-04  3.3226836331e-15  Passed
+b b~ > mu+ mu-   1.4991269334e-03  1.4991269334e-03  2.6036006251e-15  Passed
+Summary: 5/5 passed, 0/5 failed
+Gauge results (switching between Unitary/Feynman/axial gauge):
+Process          Unitary           Feynman           Relative diff.    Result
+u u~ > mu+ mu-   6.1858259409e-03  6.1858259409e-03  0.0000000000e+00  Passed
+c c~ > mu+ mu-   5.6011032321e-03  5.6011032321e-03  0.0000000000e+00  Passed
+d d~ > mu+ mu-   3.0865691250e-04  3.0865691250e-04  0.0000000000e+00  Passed
+s s~ > mu+ mu-   2.4253155656e-04  2.4253155656e-04  0.0000000000e+00  Passed
+b b~ > mu+ mu-   5.5340170058e-04  5.5340170058e-04  0.0000000000e+00  Passed
+Summary: 5/5 passed, 0/5 failed
+Process permutation results:
+Process          Min element       Max element       Relative diff.    Result
+u u~ > mu+ mu-   1.2961769882e-03  1.2961769882e-03  1.6729230380e-16  Passed
+d d~ > mu+ mu-   5.3498993848e-04  5.3498993848e-04  0.0000000000e+00  Passed
+Summary: 2/2 passed, 0/2 failed

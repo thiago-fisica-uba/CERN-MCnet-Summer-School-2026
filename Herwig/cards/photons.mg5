@@ -1,0 +1,20 @@
+# a a > l+ l- at 13 TeV with the photon PDF of the proton, cuts of the ATLAS measurement at low mass
+set automatic_html_opening False
+set auto_update 0
+generate a a > l+ l-
+output photons -nojpeg
+launch photons -n luxqed
+set ebeam 6500
+set pdlabel lhapdf
+set lhaid 325100
+set ptl 6
+set etal 3
+set mmll 12
+set drll 0
+set dynamical_scale_choice 4
+set nevents 40000
+set iseed 21
+set use_syst False
+launch photons -n ct14qed
+set lhaid 13300
+set iseed 22

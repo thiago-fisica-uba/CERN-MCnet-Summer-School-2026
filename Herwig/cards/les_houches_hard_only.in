@@ -1,0 +1,5 @@
+# The same as hard_only.in for the handler of the Les Houches files
+set /Herwig/EventHandlers/LesHouchesHandler:CascadeHandler NULL
+set /Herwig/EventHandlers/LesHouchesHandler:HadronizationHandler NULL
+set /Herwig/EventHandlers/LesHouchesHandler:DecayHandler NULL
+set /Herwig/Analysis/Basics:CheckQuark No

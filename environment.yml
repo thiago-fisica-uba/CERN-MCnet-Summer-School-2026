@@ -12,8 +12,9 @@ dependencies:
   - numpy=2.5.5
   - scipy=1.18.1
   - matplotlib=3.11.2
+  - pandas=3.1.2
   - jupyterlab
-  - pypy3.9
+  - pytest
   - compilers
   - cmake
   - make

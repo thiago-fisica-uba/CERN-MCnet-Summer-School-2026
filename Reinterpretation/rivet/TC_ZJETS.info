@@ -1,0 +1,19 @@
+Name: TC_ZJETS
+Year: 2026
+Summary: Jet and b-jet multiplicity in Z events
+Experiment: NONE
+Collider: LHC
+Status: UNVALIDATED
+Reentrant: true
+Authors:
+ - Thiago Corte
+References: []
+RunInfo: Proton-proton collisions with a leptonically decaying Z boson (or a Z').
+Beams: [p+, p+]
+Energies: [[6500,6500]]
+Description:
+  'Dressed lepton pairs with mass between 80 and 100 GeV. Jets are anti-kT with R = 0.4, from the particles with pseudorapidity below 4.9 that are not muons nor invisible, with transverse momentum above 10 GeV and rapidity below 4.5. LEVEL=DETECTOR applies the ATLAS Run 2 jet smearing and the b-tagging efficiencies, and OVERLAP=REMOVE discards the jets within R = 0.4 of a selected lepton.'
+Options:
+ - LMODE=EL,MU
+ - LEVEL=PARTICLE,DETECTOR
+ - OVERLAP=KEEP,REMOVE

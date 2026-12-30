@@ -1,0 +1,4 @@
+# Stop at the partons; the decays of the hadrons go away with them
+set /Herwig/EventHandlers/EventHandler:HadronizationHandler NULL
+set /Herwig/EventHandlers/EventHandler:DecayHandler NULL
+set /Herwig/Analysis/Basics:CheckQuark No

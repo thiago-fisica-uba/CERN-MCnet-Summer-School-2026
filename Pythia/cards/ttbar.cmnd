@@ -1,0 +1,12 @@
+! Top pairs at the LHC
+Main:numberOfEvents = 10000
+Random:setSeed = on
+Random:seed = 1
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:eCM = 13600.
+Top:gg2ttbar = on
+Top:qqbar2ttbar = on

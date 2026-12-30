@@ -1,0 +1,29 @@
+# The four ways of asking for a muon pair. The decay chain is run with and without cuts on the decay products.
+set automatic_html_opening False
+import model sm
+generate p p > z, z > mu+ mu-
+output z_chain
+launch z_chain -n default
+set use_syst False
+set nevents 50000
+launch z_chain -n cut_decays
+set use_syst False
+set nevents 50000
+set cut_decays True
+generate p p > mu+ mu- $ z
+output z_dollar
+launch z_dollar -n default
+set use_syst False
+set nevents 50000
+set sde_strategy 1
+generate p p > mu+ mu- / z
+output z_slash
+launch z_slash -n default
+set use_syst False
+set nevents 50000
+# undecayed Z, for the narrow width relation sigma(p p > z) x BR(z > mu+ mu-)
+generate p p > z
+output z_onshell
+launch z_onshell -n default
+set use_syst False
+set nevents 10000

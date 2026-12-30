@@ -1,0 +1,8 @@
+# The process of the tutorial built in MadGraph: top pair production.
+set automatic_html_opening False
+import model sm
+generate p p > t t~
+output ttbar
+launch ttbar -n default
+set use_syst False
+set nevents 10000

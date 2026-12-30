@@ -14,10 +14,10 @@ was tested on CPU threads with the OpenMP system of Thrust, where it gives the h
     ./build/rambo --backend serial --n 4 --output n4       # n4_y.csv, n4_pt.csv; any wrong option prints the help
     ./build/rambo --backend openmp --threads 2
     ./build/rambo_thrust --backend thrust --threads 2      # built if the Thrust headers are found
-    python3 scripts/run_scans.py build                     # tables in data/
+    python3 scripts/run_scans.py build                     # tables in data/, except cuda_kernels.csv
 
 It needs CMake 3.20, a C++17 compiler and OpenMP. The CUDA backend is added to `rambo` if a CUDA compiler is found. If the headers of
-Thrust are not in a standard place, add `-DTHRUST_INCLUDE_DIR=...`.
+Thrust are not in a standard place, add `-DTHRUST_INCLUDE_DIR=...`. The registers in `cuda_kernels.csv` are those that nvcc prints during the build.
 
 On a machine with a GPU:
 

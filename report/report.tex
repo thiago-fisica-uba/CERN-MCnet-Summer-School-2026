@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,graphicx,booktabs,caption}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\TeV}{\,\mathrm{TeV}}
+\newcommand{\pT}{p_{T}}
+
+\title{From the parton shower to exclusion limits:\\a study with Monte Carlo event generators}
+\author{Thiago Corte\\\small Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent This report collects the main results of my solutions to the tutorials of the CERN-MCnet Summer School 2026~\cite{mcnet}.
+A dipole shower for $e^+e^-$ annihilation is written and matched to next-to-leading order with two methods. Pythia~8, Herwig~7 and Sherpa~3 are used to
+measure the effect of each stage of the simulation and are compared with LHC and LEP data. The first emission controls the tails of the transverse momentum distributions, which need matching or merging, while color reconnection, diffraction and the parton densities of the tune control the soft
+observables. The last part derives limits on a heavy $Z'$ boson from published measurements.
+\end{abstract}
+
+\section{Introduction}
+
+The simulation of a hadron collision combines a perturbative calculation of the hard process, a parton shower, multiparton interactions and a model of hadronization.
+Each public generator makes different choices for these steps, and knowing which one is responsible for a given feature of the data is necessary to use them.
+The tutorials cover this question from both sides, by programming the shower and by switching on and off the parts of the complete generators.
+The details and the code are in the folders of the repository. The uncertainties are statistical unless something else is stated.
+
+\section{A parton shower matched to next-to-leading order}
+
+The shower evolves a set of color dipoles with Catani-Seymour kinematics, following ref.~\cite{hoche}, for $e^+e^-\to\gamma^*/Z\to q\bar q$ at the Z pole. The probability of having no
+emission above $1\GeV$ is $0.04746\pm0.00030$ in $5\times10^5$ events, and the numerical integral of the splitting functions gives 0.04727. The Durham resolutions $y_{23}$ to $y_{56}$ were compared with the Sherpa histograms
+distributed with the tutorial. The four values of $\chi^2$ per bin are between 1.1 and 1.4; the largest, for $y_{34}$, has a p-value of 0.01.
+
+The renormalization scale is varied with weights computed during the evolution. They reproduce the results of separate runs, and because the two samples share their fluctuations a comparison between
+scales is as precise as one with 6 to 21 times more independent events.
+
+The first emission is corrected to the exact matrix element of $e^+e^-\to q\bar qg$, and the cross section is normalized to next-to-leading order with POWHEG~\cite{powheg} and MC@NLO~\cite{mcatnlo}. The totals are
+$44138.3$~pb and $44175\pm27$~pb, against $42540.5$~pb at leading order. At a very small coupling both methods reproduce the matrix element, as they must. At the physical coupling MC@NLO is
+higher than POWHEG by $2.2\pm0.5\,\%$ for $y_{23}>10^{-1.5}$ and by $4.7\pm1.1\,\%$ for $y_{23}>10^{-0.9}$, which is a difference of higher order and is smaller than the scale uncertainty of 6\,\%
+(figure~\ref{fig:match}).
+
+\begin{figure}[htb]
+\centering\includegraphics[width=\textwidth]{shower_matching.png}
+\caption{Durham jet resolutions with the shower alone, with the matrix-element correction and with the two matching methods. The bands are the variation of the renormalization scale of the shower by a factor two in $\mu^2$.}\label{fig:match}
+\end{figure}
+
+\section{Pythia: soft collisions and color reconnection}
+
+Pythia with the Monash tune was compared with measurements of LEP and the LHC through Rivet~\cite{rivet}. At $7\TeV$ the density of charged particles with $\pT>100$~MeV agrees with ATLAS within 3\,\%.
+At $13\TeV$, an energy that was not used in the tune, the density with $\pT>500$~MeV is 7\,\% too high. In Z decays the event shapes agree within 5 to 10\,\%, except the momentum out of the event plane, which needs at least
+four hard partons and is 40\,\% too low at $3\GeV$. The jets of photon-photon collisions measured by OPAL are reproduced with $\chi^2/n=8.0/6$ and $5.2/6$ in two regions of pseudorapidity.
+
+The clearest effect of a single component is that of color reconnection (figure~\ref{fig:cr}). In the data the mean $\pT$ grows by a factor $1.312\pm0.006$ between 5 and 50 charged particles. The default model gives $1.364\pm0.008$, and
+without reconnection the growth is only $1.173\pm0.009$ and there are 26\,\% more particles than in the data. The three available models recover the growth and leave an excess of 7 to 10\,\%, but none of them is compatible with the experimental precision of 0.3\,\%.
+
+\begin{figure}[htb]
+\centering\includegraphics[width=\textwidth]{color_reconnection.png}
+\caption{Mean transverse momentum against multiplicity, multiplicity and density of charged particles at $13\TeV$ for four options of color reconnection, compared with ATLAS data.}\label{fig:cr}
+\end{figure}
+
+\section{Herwig: showers, matching and hadronization}
+
+Herwig~\cite{herwig} has two parton showers, angular ordered and dipole, and generates NLO matched events with Matchbox~\cite{matchbox}. For $pp\to e^+e^-$ at $13\TeV$ the two showers agree within about 10\,\% for $\pT(ee)$ between 7 and $40\GeV$.
+Above that, the result depends on the first emission more than on the ordering variable: without the matrix-element correction the angular-ordered shower falls as fast as the dipole one. Hadronization changes the jets, with 12\,\% fewer above $20\GeV$, and has no
+measurable effect on the leptons.
+
+The NLO cross section is larger than the leading order by a factor $1.141\pm0.004$, and the MC@NLO and POWHEG samples reproduce it with both showers. Figure~\ref{fig:herwig} compares them with ATLAS data~\cite{atlasz}. The matched samples have between 1.1 and 1.6\,\% of the
+events above $100\GeV$ and the data have 2.2\,\%, because this region is described only at leading order.
+
+In minimum-bias events at $7\TeV$ large rapidity gaps need the diffractive processes: the cross section for a forward gap between 4 and 8 units is $3.93\pm0.12$~mb with them, $0.10\pm0.02$~mb without them, and 3.99~mb in the data. The ratio $\Xi^-/\Lambda$ is sensitive
+to the origin of the strange quarks. CMS measures $0.109\pm0.006$, and for a similar $K^0_S$ yield the simulation gives $0.134\pm0.005$ if the additional strangeness comes from cluster fission and $0.146\pm0.004$ if it comes from gluon splitting.
+
+These runs do not use the parton densities of the default tune, and this has a cost: with the NNLO set used here the charged multiplicity is 15\,\% too low, and 7\,\% with a leading-order set. The minimum-bias results are therefore valid as differences between
+runs, and not as predictions of the Herwig tune.
+
+\begin{figure}[htb]
+\centering\includegraphics[width=0.85\textwidth]{herwig_matching.png}
+\caption{Transverse momentum of the lepton pair with the two showers of Herwig and four matching options, compared with ATLAS data.}\label{fig:herwig}
+\end{figure}
+
+\section{Sherpa: top pairs and W bosons}
+
+The leading-order cross sections agree with an independent integration: $485.0\pm1.0$ against 483.6~pb for top pairs, and $35669\pm31$ against 35652~pb for $W\to e\nu,\mu\nu$ at $13\TeV$. In top events, hadronization and
+multiparton interactions raise the mean number of charged particles from 12 to 230.
+
+Figure~\ref{fig:atlas} compares the samples with ATLAS measurements of dileptonic top events. The matrix element with one additional parton, merged with the CKKW
+method~\cite{ckkw}, is necessary for the additional jets: for the $\pT$ of the first one, $\chi^2$ goes from 96.5 to 5.0 for 7 bins. It does not help with the leptons, whose $\pT$ is harder than the data above $100\GeV$ in both cases. These
+values do not include the correlations between bins.
+
+For the W, MC@NLO gives $20.519\pm0.022$~nb for one lepton flavor, a factor $1.150\pm0.002$ above leading order. ATLAS measures $20.64\pm0.70$~nb~\cite{atlasw}. The scale
+uncertainty decreases from $^{+12}_{-13}\,\%$ to $^{+3}_{-5}\,\%$. Finally, a template fit to the transverse mass of $4\times10^4$ simulated events recovers the W mass, with $80.420\pm0.042\GeV$ for an input of
+$80.379\GeV$.
+
+\begin{figure}[htb]
+\centering\includegraphics[width=0.95\textwidth]{sherpa_atlas.png}
+\caption{Sherpa samples of top pairs compared with ATLAS data from Rivet: additional jets, gap fraction, leptons and charged particles.}\label{fig:atlas}
+\end{figure}
+
+\section{Reinterpretation: limits on a \texorpdfstring{$Z'$}{Z'} boson}
+
+The last chain starts from the Lagrangian of a $Z'$ with the couplings of the Z multiplied by $\kappa_L$~\cite{fuks}. MadGraph~\cite{mg5} generates the signal, Pythia showers it, Rivet applies the selections of published analyses and
+Contur~\cite{contur} converts the result into an exclusion. The calculation was checked at each step: the Drell-Yan cross section for $m_{\ell\ell}>50\GeV$ is $1764.0\pm1.7$~pb in MadGraph and 1763.2~pb in an independent integration, and the two Rivet
+analyses written for the tutorial give the same histograms as a separate implementation run on the same events, except for one event in the number of b-jets.
+
+The cross section of the $Z'$ falls from 175~pb at $500\GeV$ to 0.47~pb at $2\TeV$, mostly because of the parton luminosity. With one unfolded CMS measurement of the dilepton mass~\cite{cms}, couplings above $\kappa_L=0.33$ are excluded at
+$2\TeV$ at 95\,\% confidence level. Adding the ATLAS search with $139~\mathrm{fb}^{-1}$~\cite{atlas} moves this limit to 0.17 and excludes the sequential $Z'$ ($\kappa_L=1$) at $3\TeV$.
+
+At $4\TeV$ Contur does not exclude it, although ATLAS does up to $5.1\TeV$ with the same data. The reason is that Contur assigns a minimum Gaussian uncertainty to each bin, which is much larger than the
+expected background in the tail. With Poisson counts the same spectrum gives $\kappa_L<0.42$ at $4\TeV$ (figure~\ref{fig:limits}). This estimate has no systematic uncertainties, but it explains the difference.
+
+\begin{figure}[htb]
+\centering\includegraphics[width=0.6\textwidth]{zprime_limits.png}
+\caption{Upper limits at 95\,\% confidence level on the coupling of the $Z'$ relative to that of the Z.}\label{fig:limits}
+\end{figure}
+
+\section{Phase space on parallel hardware}
+
+The RAMBO algorithm~\cite{rambo}, which generates massless particles uniformly in phase space, was written in C++ with backends for a serial processor, OpenMP, Thrust and CUDA. The program agrees event by event
+with a separate implementation in numpy, with differences below $10^{-12}\GeV$, and its spectra agree with the exact ones for 2 to 8 particles with $10^7$ events. The algorithm is not efficient for physical processes. For $gg\to gg$ at $1\TeV$ with $\pT>100\GeV$, only
+1.95\,\% of the events survive the unweighting, and 21\,\% if the rapidity is sampled uniformly. Two threads give a speed-up of 1.7 on average.
+The CUDA kernels were compiled but were not run on a GPU, so this work contains no measurement of their speed.
+
+\section{Limitations}
+
+The samples have between a few thousand and $2\times10^6$ events, limited by a machine with two cores, and the tails of some distributions have large errors. The comparisons with data neglect the correlations between bins, so the values of $\chi^2$ rank the
+predictions but are not converted into probabilities. Each run used the central member of one PDF set, and no complete PDF uncertainty is given. The signal of the $Z'$ is at leading order and its interference with the Drell-Yan process is neglected.
+There is no detector simulation, except for the smearing of jets in one Rivet analysis.
+
+\section{Conclusions}
+
+The same pattern appears in the shower written here and in the three generators. The soft and collinear region is described by the shower and depends on its tune, and the hard region needs exact matrix elements for as many partons as the
+observable resolves. MC@NLO and POWHEG give the same cross sections, and for $e^+e^-$ their difference in the hard region is smaller than the scale uncertainty.
+
+For soft physics, switching off one component at a time shows which observable measures it: the mean $\pT$ against the multiplicity for color reconnection, the forward gap for diffraction and $\Xi^-/\Lambda$ for the origin of strangeness.
+The parameters of a tune are valid only with its parton densities, which was seen with both Pythia and Herwig.
+
+In the reinterpretation, the independent checks found two problems that the programs did not report: a wrong cross section in the event files, and a limit weakened by the treatment of bins with few events. A number at the end of such a chain should not be
+used without them.
+
+\begin{thebibliography}{99}\small
+\bibitem{mcnet} Tutorials of the CERN-MCnet Summer School 2026, \url{https://gitlab.com/hepcedar/mcnet-schools/cern-2026}.
+\bibitem{hoche} S.~H\"oche, \emph{Introduction to parton-shower event generators}, \href{https://arxiv.org/abs/1411.4085}{arXiv:1411.4085}.
+\bibitem{powheg} P.~Nason, \emph{JHEP} 11 (2004) 040, \href{https://arxiv.org/abs/hep-ph/0409146}{arXiv:hep-ph/0409146}.
+\bibitem{mcatnlo} S.~Frixione and B.~R.~Webber, \emph{JHEP} 06 (2002) 029, \href{https://arxiv.org/abs/hep-ph/0204244}{arXiv:hep-ph/0204244}.
+\bibitem{rivet} C.~Bierlich et al., \emph{Rivet version 4 release note}, \href{https://arxiv.org/abs/2404.15984}{arXiv:2404.15984}.
+\bibitem{herwig} G.~Bewick et al., \emph{Herwig 7.3 release note}, \href{https://arxiv.org/abs/2312.05175}{arXiv:2312.05175}.
+\bibitem{matchbox} S.~Pl\"atzer and S.~Gieseke, \emph{Dipole showers and automated NLO matching in Herwig++}, \href{https://arxiv.org/abs/1109.6256}{arXiv:1109.6256}.
+\bibitem{atlasz} ATLAS Collaboration, \emph{Eur. Phys. J. C} 80 (2020) 616, \href{https://arxiv.org/abs/1912.02844}{arXiv:1912.02844}.
+\bibitem{fuks} B.~Fuks and R.~Ruiz, \emph{JHEP} 05 (2017) 032, \href{https://arxiv.org/abs/1701.05263}{arXiv:1701.05263}.
+\bibitem{mg5} J.~Alwall et al., \emph{JHEP} 07 (2014) 079, \href{https://arxiv.org/abs/1405.0301}{arXiv:1405.0301}.
+\bibitem{contur} A.~Buckley et al., \emph{SciPost Phys. Core} 4 (2021) 013, \href{https://arxiv.org/abs/2102.04377}{arXiv:2102.04377}.
+\bibitem{cms} CMS Collaboration, \emph{JHEP} 12 (2019) 059, \href{https://arxiv.org/abs/1812.10529}{arXiv:1812.10529}.
+\bibitem{atlas} ATLAS Collaboration, \emph{Phys. Lett. B} 796 (2019) 68, \href{https://arxiv.org/abs/1903.06248}{arXiv:1903.06248}.
+\bibitem{ckkw} S.~Catani, F.~Krauss, R.~Kuhn and B.~R.~Webber, \emph{JHEP} 11 (2001) 063, \href{https://arxiv.org/abs/hep-ph/0109231}{arXiv:hep-ph/0109231}.
+\bibitem{atlasw} ATLAS Collaboration, \emph{Phys. Lett. B} 759 (2016) 601, \href{https://arxiv.org/abs/1603.09222}{arXiv:1603.09222}.
+\bibitem{rambo} R.~Kleiss, W.~J.~Stirling and S.~D.~Ellis, \emph{Comput. Phys. Commun.} 40 (1986) 359.
+\end{thebibliography}
+\end{document}

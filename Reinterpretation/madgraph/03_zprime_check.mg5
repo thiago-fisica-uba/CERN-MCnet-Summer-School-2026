@@ -1,0 +1,5 @@
+# The VPrime_NLO model: content and consistency checks.
+import model VPrime_NLO
+display particles zp
+display multiparticles
+check p p > mu+ mu-

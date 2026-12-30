@@ -1,0 +1,6 @@
+# Fixed order: no shower, no hadronization, no decays
+cd /Herwig/EventHandlers
+set EventHandler:CascadeHandler NULL
+set EventHandler:HadronizationHandler NULL
+set EventHandler:DecayHandler NULL
+set /Herwig/Analysis/Basics:CheckQuark No

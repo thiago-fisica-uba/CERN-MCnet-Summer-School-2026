@@ -18,5 +18,5 @@ To repeat a run, with Sherpa 3, Rivet 4, a C++ compiler and cmake in the path:
     WORK=/scratch ./run_all.sh # to keep the working files somewhere else
 
 The runs used Sherpa 3.0.0 and Rivet 4.1.5 from conda-forge. That build has no Rivet interface, so the events go through a named pipe. The PDF set is the
-central member of NNPDF31_nnlo_as_0118_mc instead of Sherpa's default PDF4LHC21, which was not available. For the same reason there is no PDF error
+central member of NNPDF31_nnlo_as_0118_mc instead of Sherpa's default PDF4LHC21. With one member there is no PDF error
 band; the notebook compares with the CT14 central fits instead.

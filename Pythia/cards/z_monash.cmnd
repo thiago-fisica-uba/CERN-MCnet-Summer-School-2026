@@ -1,0 +1,17 @@
+! Z production at 7 TeV, Monash tune
+Main:numberOfEvents = 200000
+Random:setSeed = on
+Random:seed = 41
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:eCM = 7000.
+WeakSingleBoson:ffbar2gmZ = on
+23:onMode = off
+23:onIfAny = 11 13
+PhaseSpace:mHatMin = 60.
+PhaseSpace:mHatMax = 120.
+HadronLevel:all = off            ! the leptons do not depend on the hadronization
+Analysis:rivet = {ATLAS_2014_I1300647}

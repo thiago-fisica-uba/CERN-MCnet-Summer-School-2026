@@ -1,0 +1,4 @@
+# Dipole shower instead of the angular-ordered one, with its own tune and massless quarks (the order of the two lines matters)
+read snippets/Dipole_AutoTunes_gss.in
+read snippets/DipoleShowerFiveFlavours.in
+set /Herwig/EventHandlers/EventHandler:CascadeHandler /Herwig/DipoleShower/DipoleShowerHandler

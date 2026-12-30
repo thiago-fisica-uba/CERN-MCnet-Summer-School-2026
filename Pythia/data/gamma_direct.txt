@@ -1,0 +1,25 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | gamma gamma -> q qbar (uds)                    261 |      125381      35851      35851 |   1.050e-07  3.029e-10 |
+ | gamma gamma -> c cbar                          262 |       78289      23844      23844 |   7.067e-08  2.505e-10 |
+ | gamma gamma -> b bbar                          263 |        1105        305        305 |   9.089e-10  2.865e-11 |
+ |                                                    |                                   |                        |
+ | sum                                                |      204775      60000      60000 |   1.766e-07  3.941e-10 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |      1   Error in Pythia::next: hadronLevel failed; try again                                                   | 
+ |      1   Error in StringFragmentation::fragment: stuck in joining                                               | 
+ |      1   Warning in Pythia::checkSettings: MPIs turned off for collision with unresolved photon                 | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 60000, failed: 0, cross section: 1.766e-07 +- 3.941e-10 mb, time: 2.721e+01 s

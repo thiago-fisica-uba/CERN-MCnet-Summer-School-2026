@@ -1,0 +1,44 @@
+# LO cross section of p p > mu+ mu- and its dependence on the cuts, the scale and the PDF set.
+set automatic_html_opening False
+import model sm
+generate p p > mu+ mu-
+output dy
+# default cards: 6.5 TeV per beam, nn23lo1, ptl > 10 GeV, |etal| < 2.5, drll > 0.4
+launch dy -n default
+set use_syst False
+set nevents 50000
+# factorization and renormalization scales up and down by two
+launch dy -n scale_half
+set use_syst False
+set nevents 10000
+set scalefact 0.5
+launch dy -n scale_twice
+set use_syst False
+set nevents 10000
+set scalefact 2.0
+# only an invariant mass cut
+launch dy -n mll50
+set use_syst False
+set nevents 10000
+set scalefact 1.0
+set ptl 0.0
+set etal -1.0
+set drll 0.0
+set mmll 50.0
+# no cut at all: the photon pole is not regulated (the muon is massless in this model)
+launch dy -n nocuts
+set use_syst False
+set nevents 10000
+set mmll 0.0
+# the numbers that are compared with my own integration: fixed scale, NNPDF3.1 through LHAPDF
+launch dy -n mll50_nnpdf31
+set use_syst False
+set nevents 10000
+set mmll 50.0
+set pdlabel lhapdf
+set lhaid 316200
+set fixed_fac_scale True
+set fixed_ren_scale True
+set dsqrt_q2fact1 91.188
+set dsqrt_q2fact2 91.188
+set scale 91.188

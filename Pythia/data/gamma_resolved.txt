@@ -1,0 +1,43 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | g g -> g g                                     111 |      496563      15427      15427 |   8.214e-08  2.762e-10 |
+ | g g -> q qbar (uds)                            112 |        7546        358        358 |   1.909e-09  4.642e-11 |
+ | q g -> q g                                     113 |     1535727      33308      33214 |   1.770e-07  3.122e-10 |
+ | q q(bar)' -> q q(bar)'                         114 |      445026      10753      10502 |   5.597e-08  1.814e-10 |
+ | q qbar -> g g                                  115 |        5206        223        218 |   1.176e-09  2.521e-11 |
+ | q qbar -> q' qbar' (uds)                       116 |        2739        155        151 |   8.169e-10  2.101e-11 |
+ | g g -> c cbar                                  121 |        1245         73         73 |   3.637e-10  2.116e-11 |
+ | q qbar -> c cbar                               122 |         664         39         39 |   1.921e-10  8.749e-12 |
+ | g g -> b bbar                                  123 |          93          5          5 |   2.006e-11  4.038e-12 |
+ | q qbar -> b bbar                               124 |         107         12         12 |   4.015e-11  5.085e-12 |
+ |                                                    |                                   |                        |
+ | sum                                                |     2494916      60353      59999 |   3.196e-07  4.588e-10 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |      1   Abort from Pythia::next: parton+hadronLevel failed; giving up                                          | 
+ |     20   Error in BeamRemnants::setKinematics: kinematics construction failed after retrying 10 times           | 
+ |    322   Error in BeamRemnants::setOneRemnKinematics: beam remnant invariant mass too large                     | 
+ |     14   Error in Pythia::next: partonLevel failed; try again                                                   | 
+ |      9   Warning in MiniStringFragmentation::ministring2two: random axis needed to break tie                    | 
+ |      1   Warning in MultipartonInteractions::init: maximum increased                                            | 
+ |     19   Warning in MultipartonInteractions::scatter: no room for remnants for given scattering                 | 
+ |      1   Warning in PhaseSpace2to2tauyz::finalKin: failed after mass assignment                                 | 
+ |     15   Warning in ProcessLevel::roomForRemnants: no room for bottom quarks in beam remnants                   | 
+ |    224   Warning in ProcessLevel::roomForRemnants: no room for charm quarks in beam remnants                    | 
+ |    113   Warning in ProcessLevel::roomForRemnants: no room for light quarks in beam remnants                    | 
+ |      7   Warning in SimpleSpaceShower::pT2nextQCD: small daughter PDF                                           | 
+ |      2   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |      2   Warning in StringFragmentation::finalRegion: random axis needed to break tie                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 59999, failed: 1, cross section: 3.196e-07 +- 4.588e-10 mb, time: 1.146e+02 s

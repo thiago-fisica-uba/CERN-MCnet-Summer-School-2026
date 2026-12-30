@@ -1,0 +1,5 @@
+# q qbar -> Z/gamma* -> e+ e- with the internal matrix element, 60 < m < 120 GeV
+insert /Herwig/MatrixElements/SubProcess:MatrixElements[0] /Herwig/MatrixElements/MEqq2gZ2ff
+set /Herwig/MatrixElements/MEqq2gZ2ff:Process Electron
+set /Herwig/Cuts/MassCut:MinM 60*GeV
+set /Herwig/Cuts/MassCut:MaxM 120*GeV

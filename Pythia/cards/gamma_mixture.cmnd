@@ -1,0 +1,24 @@
+! Jets from photon-photon collisions at LEP 2, all the contributions
+Main:numberOfEvents = 60000
+Random:setSeed = on
+Random:seed = 31
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:idA = 11
+Beams:idB = -11
+Beams:eCM = 206.
+PDF:beamA2gamma = on              ! equivalent photon flux of the leptons
+PDF:beamB2gamma = on
+Photon:ProcessType = 0
+Photon:Q2max = 2.
+Photon:Wmin = 5.
+HardQCD:all = on
+PhotonParton:all = on
+PhotonCollision:gmgm2qqbar = on
+PhotonCollision:gmgm2ccbar = on
+PhotonCollision:gmgm2bbbar = on
+PhaseSpace:pTHatMin = 2.5
+Analysis:rivet = {OPAL_2008_I754316}

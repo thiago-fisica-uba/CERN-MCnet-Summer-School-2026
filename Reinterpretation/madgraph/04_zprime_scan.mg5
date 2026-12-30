@@ -1,0 +1,30 @@
+# Mass scan of the Z' of VPrime_NLO, with the width recomputed at every point.
+set automatic_html_opening False
+import model VPrime_NLO
+generate p p > zp
+output zp_onshell
+launch zp_onshell -n scan
+set use_syst False
+set nevents 10000
+set mzp scan:[500,1000,1500,2000]
+set wzp Auto
+generate p p > zp, zp > mu+ mu-
+output zp_mumu
+launch zp_mumu -n scan
+set use_syst False
+set nevents 10000
+set mzp scan:[500,1000,1500,2000]
+set wzp Auto
+# point compared with my own integration and with Pythia 8
+launch zp_onshell -n nnpdf31
+set use_syst False
+set nevents 10000
+set mzp scan:[500,1000,1500,2000]
+set wzp Auto
+set pdlabel lhapdf
+set lhaid 316200
+set fixed_fac_scale True
+set fixed_ren_scale True
+set dsqrt_q2fact1 1000.0
+set dsqrt_q2fact2 1000.0
+set scale 1000.0

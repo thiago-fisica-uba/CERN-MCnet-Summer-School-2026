@@ -1,0 +1,3 @@
+# Dipole shower for the events of the Les Houches files
+read dipole_shower.in
+set /Herwig/EventHandlers/LesHouchesHandler:CascadeHandler /Herwig/DipoleShower/DipoleShowerHandler

@@ -1,0 +1,32 @@
+# Hadron-level events (Pythia 8 shower, hadronization and underlying event) in HepMC format.
+# SM background: Drell-Yan above 50 GeV
+set automatic_html_opening False
+import model sm
+generate p p > mu+ mu-
+output dy_shower
+launch dy_shower -n mll50
+shower=PYTHIA8
+set use_syst False
+set nevents 10000
+set ptl 0.0
+set etal -1.0
+set drll 0.0
+set mmll 50.0
+# Z' with the decay of the tutorial, and with all its decays (done by Pythia with the widths of the param card)
+import model VPrime_NLO
+generate p p > zp, zp > mu+ mu-
+output zp_mumu_shower
+launch zp_mumu_shower -n m2000
+shower=PYTHIA8
+set use_syst False
+set nevents 10000
+set mzp 2000
+set wzp Auto
+generate p p > zp
+output zp_all_shower
+launch zp_all_shower -n m2000
+shower=PYTHIA8
+set use_syst False
+set nevents 10000
+set mzp 2000
+set wzp Auto

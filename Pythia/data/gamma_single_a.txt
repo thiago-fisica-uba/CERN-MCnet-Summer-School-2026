@@ -1,0 +1,31 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | g gamma -> q qbar (uds)                        271 |      286401      24212      24195 |   3.403e-08  1.193e-10 |
+ | g gamma -> c cbar                              272 |      122241      11001      10996 |   1.504e-08  8.030e-11 |
+ | g gamma -> b bbar                              273 |        3680        239        238 |   3.659e-10  1.152e-11 |
+ | q gamma -> q g (udscb)                         274 |      303518      26869      24559 |   3.386e-08  9.576e-11 |
+ |                                                    |                                   |                        |
+ | sum                                                |      715840      62321      59988 |   8.330e-08  1.732e-10 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |     12   Abort from Pythia::next: parton+hadronLevel failed; giving up                                          | 
+ |   3057   Error in BeamRemnants::setOneRemnKinematics: beam remnant invariant mass too large                     | 
+ |    233   Error in Pythia::next: partonLevel failed; try again                                                   | 
+ |     21   Warning in ProcessLevel::roomForRemnants: no room for bottom quarks in beam remnants                   | 
+ |   1327   Warning in ProcessLevel::roomForRemnants: no room for charm quarks in beam remnants                    | 
+ |    973   Warning in ProcessLevel::roomForRemnants: no room for light quarks in beam remnants                    | 
+ |      1   Warning in Pythia::checkSettings: MPIs turned off for collision with unresolved photon                 | 
+ |      1   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
+events: 59988, failed: 12, cross section: 8.330e-08 +- 1.732e-10 mb, time: 6.889e+01 s

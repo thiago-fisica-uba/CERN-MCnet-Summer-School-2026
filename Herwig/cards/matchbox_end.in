@@ -1,0 +1,3 @@
+# Five massless flavours in the protons. ProductionMode only fixes the settings for large runs
+read Matchbox/FiveFlavourScheme.in
+do /Herwig/MatrixElements/Matchbox/Factory:ProductionMode

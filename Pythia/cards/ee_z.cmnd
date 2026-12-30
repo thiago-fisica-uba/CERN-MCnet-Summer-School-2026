@@ -1,0 +1,17 @@
+! Hadronic Z decays at LEP 1
+Main:numberOfEvents = 80000
+Random:setSeed = on
+Random:seed = 21
+Next:numberCount = 0
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:idA = 11
+Beams:idB = -11
+Beams:eCM = 91.2
+PDF:lepton = off                  ! no initial-state radiation, as in the corrected data
+WeakSingleBoson:ffbar2gmZ = on
+23:onMode = off
+23:onIfAny = 1 2 3 4 5
+Analysis:rivet = {ALEPH_1996_I428072,DELPHI_1996_I424112,OPAL_2004_I669402,L3_2004_I652683}

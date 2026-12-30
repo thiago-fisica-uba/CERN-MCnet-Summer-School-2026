@@ -1,0 +1,26 @@
+ *-------  PYTHIA Event and Cross Section Statistics  -------------------------------------------------------------*
+ |                                                                                                                 |
+ | Subprocess                                    Code |            Number of events       |      sigma +- delta    |
+ |                                                    |       Tried   Selected   Accepted |     (estimated) (mb)   |
+ |                                                    |                                   |                        |
+ |-----------------------------------------------------------------------------------------------------------------|
+ |                                                    |                                   |                        |
+ | g g -> t tbar                                  601 |      149863       8680       8680 |   4.958e-07  2.689e-09 |
+ | q qbar -> t tbar                               602 |       18563       1320       1320 |   7.202e-08  1.044e-09 |
+ |                                                    |                                   |                        |
+ | sum                                                |      168426      10000      10000 |   5.678e-07  2.884e-09 |
+ |                                                                                                                 |
+ *-------  End PYTHIA Event and Cross Section Statistics ----------------------------------------------------------*
+
+ *-------  PYTHIA Error and Warning Messages Statistics  ----------------------------------------------------------* 
+ |                                                                                                                 | 
+ |  times   message                                                                                                | 
+ |                                                                                                                 | 
+ |     22   Error in Pythia::next: hadronLevel failed; try again                                                   | 
+ |     22   Error in SimpleSpaceShower::pT2nearThreshold: stuck in loop                                            | 
+ |     22   Error in StringFragmentation::fragmentToJunction: Too many attempts to fragment junction               | 
+ |      2   Warning in MultipartonInteractions::pTnext: weight above unity                                         | 
+ |      3   Warning in Pythia::check: energy-momentum not quite conserved                                          | 
+ |      1   Warning in SimpleSpaceShower::pT2nextQCD: weight above unity                                           | 
+ |                                                                                                                 | 
+ *-------  End PYTHIA Error and Warning Messages Statistics  ------------------------------------------------------* 
